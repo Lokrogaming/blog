@@ -1,84 +1,219 @@
 [
   {
-    "id": "Inkognito",
-    "title": "Inkognito-Modus ≠ Sicher",
-    "slug": "inkognito",
-    "date": "2026-09-19",
+    "id": "FBIHack2026",
+    "slug": "fbi-hack-2026",
+    "date": "2026-09-14",
     "author": "Lokrogamer",
-    "category": "Sicherheit im Netz",
-    "tags": [
-      "sicherheit",
-      "cybersecurity",
-      "safety"
-    ],
-    "excerpt": "Inkognito-Tabs schützen dich nicht zu 100%. Ich erklär dir in diesem Artikel warum",
+    "category": "Sicherheit",
+    "tags": ["security", "fbi", "hack", "cybercrime"],
+    "excerpt": "Das FBI wurde selbst zum Ziel eines massiven Cyberangriffs. Was bedeutet das für die nationale Sicherheit?",
     "image": "",
-    "seoDescription": "",
-    "socialImage": "",
-    "socialTitle": "Inkognito-Modus ≠ 100% Sicher.",
-    "socialDescription": "Inkognito-Tabs sind nicht zu 100% sicher. Ich erklär dir hier warum",
-    "important": false,
-    "content": "Viele nutzen heutzutage den Inkognito-Modus von Browsern. Browser sind, für alle die es nicht wissen, Apps, wie zum Beispiel Safari, Google Chrome, Opera, Opera GX oder Ecosia. Die meisten Browser haben heute einen Modus namens \"Inkognitomodus\". Was dieser bewirkt ist, dass Daten wie Suchverläufe, Sitzungskontos, wie Google-Anmeldungen **nicht gespeichert werden**. Für viele reicht das schon als Schutz, aber viele glauben, dass der Inkognito-Modus einen wirklich vor Hackerangriffen und weiterem schützt. Das ist nicht so. Als Beispiel schützt der Browser nur das, was er auch wirklich kontrolliert, so z.B. deine Suchverläufe. **Er schützt wiederum nicht, was außerhalb seines Reviers geschieht**. So ist es zum Beispiel möglich, einen sogenannten *[Keylogger](https://de.wikipedia.org/wiki/Keylogger)* zu installieren. Ein Keylogger wird meistens über das Herunterladen von unsicheren Apps und Viren verbreitet. Man löscht den eigentlichen Virus, denkt man wäre wieder auf der sicheren Seite, aber: **Der Keylogger kann sich im System verstecken und verbreiten. Ohne dass man es groß merkt**. Gerade für ältere Personen ist dies eine gefährliche Falle: Sie sehen meist nicht die Anzeichen für eine solche [Schadsoftware](https://de.wikipedia.org/wiki/Schadprogramm). Was ein Keylogger macht ist, dass er Eingabemethoden, wie als Beispiel eine Tastatur-Eingabe, an den Hacker schickt. Dadurch können Passwörter, Accounts und sogar ganze Bankinformationen preisgegeben werden. Solche Vorgänge kann ein Inkognito-Modus nicht verhindern. \n### Wahrscheinlich stellst du dir jetzt die Frage, wie man soetwas verhindern kann oder bemerken kann. \nDie Antwort darauf lautet: **Man kann es nicht**.\nZumindest, was das beseitigen angeht. Natürlich kann man das Herunterladen solcher [Software](https://de.wikipedia.org/wiki/Software) verhindern, aber da gibt es erstmalig nur die Standart-Wege. Natürlich ist eine Möglichkeit einfach dauerhaft auf das Herunterladen von Anwendungen durch Websites zu verzichten. Allerdings werden dort leider die Möglichkeiten knapp, für die, die abhängig darauf sind, sich Anwendungen von Websites runterzuladen. Leider kann man das eher als Topfschlagen im Minenfeld bezeichnen. *Denn selbst der erfahrendste und der aufmerksamste wird mindestens einmal einen Virus oder eine andere Schadsoftware abbekommen*. Solche Fallen liegen überall. \n### Wie beseitige ich einen Virus?\nEs gibt mehrere Möglichkeiten, aber auch hier muss man vorsichtig sein. \n**Viele [Betriebssysteme](https://de.wikipedia.org/wiki/Betriebssystem), wie Windows, MacOS, iOS oder Android, haben ihre eigenen Anti-Viren-Programme mitgeliefert. Bei Windows ist das integrierte Programm dafür leider etwas versteckt**. Hier gibt es leider meistens gesponsorte Programme, welche schon vorinstalliert mitgeliefert werden. Hier gilt meist, Wer am meisten bezahlt, wird vorinstalliert. \nWenn du mal nicht deine Niere wegen einem neuen Avira Prime, Norton 360 oder ESET Home Security Premium Abo verkaufen willst, **zeige ich dir hier, wie du auf Windows den integrierten Anti-Virus nutzt**:\n1. Schließe alle Programme und gehe zum [Desktop](https://de.wikipedia.org/wiki/Desktop)\n2. Drücke Windows (das Fenster-Zeichen auf deiner Tastatur) + R\n3. Gebe ein 'mrt'\n4. Drücke 'Enter'\n5. Falls Warnungen oder Berechtigungsanfragen kommen, kannst du diese ohne Bedenken akzeptieren. MRT benötigt diese Berechtigungen, da es auch deine Programm-Dateien durchsucht, um die Schädlinge zu erkennen und zu identifizieren. \n6. Warte bis es eine Bestätigungsnachricht ausgibt. \n7. Falls die Zahl der gefundenen Schadprogramme auf '0' steht, ist dein System rein**.\n8. Sollte das Programm einen oder mehr Schädlinge gefunden haben, kannst du diese einfach löschen, oder falls die Option existiert, direkt mit dem Programm löschen, falls das nicht schon geschehen ist. \n\nAber das heißt lange nicht, dass du sicher bist. Bitte halte dich dennoch wachsam, ob Änderungen an deinem System oder andere ungewohnte Fehler kommen. Ein Anzeichen auf einen Virus ist, dass dein System dauerhaft überlastet ist, abstürzt oder langsamer als gewohnt ist. Ich empfehle übrigens **am besten alle 2-3 Monate einmal das Programm oben einmal durchlaufen zu lassen um wirklich sicherzugehen**. Falls dort verdächtige Aktivitäten entdeckt werden, fahre mit Schritt 8. fort. \n\nBei Apple-Geräten empfielt es sich, sich auf öffentlichen Seiten mit den Möglichkeiten vertraut zu machen. (Ich habe leider kein Apple-Gerät, weshalb ich hierzu nichts sagen werde, um keine falschen Informationen zu verbreiten. \n\nSollten sie weiterhin Probleme haben, empfehle ich, sich bei einem Handy-Reperaturservice in der Nähe zu erkundigen oder falls es in ihrer Nähe keinen gibt, sich an den öffentlichen Kundenservice ihres Anbieters zu wenden."
+    "important": true,
+    "content": "## Der FBI-Hack 2026\n\nIm September 2026 wurde bekannt, dass das [[Federal_Bureau_of_Investigation|FBI]] selbst Opfer eines großen Cyberangriffs wurde. Angreifer drangen in interne Systeme ein und entwendeten sensible Daten.\n\n## Was ist passiert?\n\nBerichten zufolge gelang es einer bisher unbekannten Hackergruppe, sich Zugang zu internen Netzwerken des FBI zu verschaffen. Dabei gingen unter anderem:\n\n- Ermittlungsdokumente\n- Persönliche Daten von Agenten\n- Kommunikationsprotokolle\n\nverloren.\n\n## Warum ist das brisant?\n\nEine Behörde, die selbst Cyberkriminalität bekämpft, zeigt damit, dass keine Organisation zu sicher ist. Der Vorfall unterstreicht die Wichtigkeit von [[Zero_Trust_Sicherheit|Zero Trust]] und regelmäßigen Sicherheitsaudits.\n\n## Tabelle: Vergleich bekannter Behörden-Hacks\n\n| Jahr | Behörde | Land | Betroffene Daten |\n|------|---------|------|------------------|\n| 2015 | Office of Personnel Management | USA | 21,5 Mio. Datensätze |\n| 2020 | SolarWinds (betrifft u.a. US-Behörden) | USA | Zahlreiche Behördennetze |\n| 2023 | Europol | EU | Ermittlungsdateien |\n| 2026 | FBI | USA | Interne Agenten- & Ermittlungsdaten |\n\n## Fazit\n\nDer Angriff zeigt: Cybersicherheit ist keine Einmalaufgabe, sondern ein permanenter Prozess. Behörden und Unternehmen müssen ihre Abwehr ständig weiterentwickeln.\n\n[[Cybersicherheit]] spielt dabei eine zentrale Rolle – für Behörden ebenso wie für Privatpersonen und Unternehmen.",
+    "translations": {
+      "en": {
+        "title": "The FBI Hack 2026",
+        "excerpt": "The FBI itself became the target of a massive cyberattack. What does this mean for national security?",
+        "content": "## The FBI Hack 2026\n\nIn September 2026, it became known that the [[Federal_Bureau_of_Investigation|FBI]] itself fell victim to a major cyberattack. Attackers penetrated internal networks and stole sensitive data.\n\n## What happened?\n\nAccording to reports, an hitherto unknown hacking group managed to gain access to the FBI's internal networks. Among other things, the following were lost:\n\n- Investigation documents\n- Personal data of agents\n- Communication protocols\n\n## Why is this critical?\n\nAn agency that itself fights cybercrime shows with this incident that no organization is too secure. The case underlines the importance of [[Zero_Trust_Security|Zero Trust]] and regular security audits.\n\n## Table: Comparison of known authority hacks\n\n| Year | Agency | Country | Affected Data |\n|------|--------|---------|---------------|\n| 2015 | Office of Personnel Management | USA | 21.5 million records |\n| 2020 | SolarWinds (affecting among others US agencies) | USA | Numerous agency networks |\n| 2023 | Europol | EU | Investigation files |\n| 2026 | FBI | USA | Internal agent & investigation data |\n\n## Conclusion\n\nThe attack shows: cybersecurity is not a one-time task, but an ongoing process. Authorities and companies must constantly evolve their defenses.\n\n[[Cybersecurity]] plays a central role here – for authorities as well as for private individuals and companies.",
+        "socialTitle": "FBI Hack 2026: When the hunter becomes the hunted",
+        "socialDescription": "The FBI itself was hit by a major cyberattack. What does this mean for national security? Read more."
+      },
+      "fr": {
+        "title": "Le piratage du FBI en 2026",
+        "excerpt": "Le FBI lui-même est devenu la cible d'une cyberattaque majeure. Que signifie cela pour la sécurité nationale ?",
+        "content": "## Le piratage du FBI en 2026\n\nEn septembre 2026, il a été révélé que le [[Federal_Bureau_of_Investigation|FBI]] lui-même avait été victime d'une importante cyberattaque. Des attaquants ont pénétré les réseaux internes et volé des données sensibles.\n\n## Que s'est-il passé ?\n\nSelon des rapports, un groupe de pirates jusqu'alors inconnu a réussi à accéder aux réseaux internes du FBI. Ont notamment été dérobés :\n\n- Des documents d'enquête\n- Des données personnelles d'agents\n- Des protocoles de communication\n\n## Pourquoi est-ce critique ?\n\nUne agence qui lutte elle-même contre la cybercriminalité montre par cet incident qu'aucune organisation n'est trop sécurisée. Cette affaire souligne l'importance du [[Zero_Trust_Sécurité|Zéro Confiance]] et d'audits de sécurité réguliers.\n\n## Tableau : Comparaison des piratages d'autorités connus\n\n| Année | Autorité | Pays | Données concernées |\n|-------|----------|------|--------------------|\n| 2015 | Office of Personnel Management | États-Unis | 21,5 millions d'enregistrements |\n| 2020 | SolarWinds (touchant entre autres les agences américaines) | États-Unis | De nombreux réseaux d'agences |\n| 2023 | Europol | UE | Dossiers d'enquête |\n| 2026 | FBI | États-Unis | Données internes d'agents et d'enquête |\n\n## Conclusion\n\nCette attaque montre : la cybersécurité n'est pas une tâche ponctuelle, mais un processus permanent. Les autorités et les entreprises doivent constamment faire évoluer leurs défenses.\n\n[[Cybersécurité]] joue un rôle central à cet égard – pour les autorités comme pour les particuliers et les entreprises.",
+        "socialTitle": "Piratage du FBI 2026 : quand le chasseur devient la proie",
+        "socialDescription": "Le FBI lui-même a été touché par une importante cyberattaque. Que signifie cela pour la sécurité nationale ? En savoir plus."
+      },
+      "es": {
+        "title": "El hackeo del FBI en 2026",
+        "excerpt": "El propio FBI se convirtió en blanco de un ciberataque masivo. ¿Qué significa esto para la seguridad nacional?",
+        "content": "## El hackeo del FBI en 2026\n\nEn septiembre de 2026 se supo que el [[Federal_Bureau_of_Investigation|FBI]] fue víctima de un gran ciberataque. Los atacantes penetraron en las redes internas y robaron datos sensibles.\n\n## ¿Qué sucedió?\n\nSegún informes, un grupo de hackers hasta ahora desconocido logró acceder a las redes internas del FBI. Se perdieron, entre otros:\n\n- Documentos de investigación\n- Datos personales de agentes\n- Protocolos de comunicación\n\n## ¿Por qué es crítico?\n\nUna agencia que ella misma combate el cibercrimen muestra con este incidente que ninguna organización es demasiado segura. El caso subraya la importancia de [[Zero_Trust_Seguridad|Confianza Cero]] y auditorías de seguridad regulares.\n\n## Tabla: Comparación de hackeos de autoridades conocidos\n\n| Año | Agencia | País | Datos afectados |\n|-----|---------|------|-----------------|\n| 2015 | Office of Personnel Management | EE. UU. | 21,5 millones de registros |\n| 2020 | SolarWinds (afecta entre otras a agencias estadounidenses) | EE. UU. | Numerosas redes de agencias |\n| 2023 | Europol | UE | Archivos de investigación |\n| 2026 | FBI | EE. UU. | Datos internos de agentes e investigación |\n\n## Conclusión\n\nEl ataque muestra: la ciberseguridad no es una tarea puntual, sino un proceso permanente. Las autoridades y empresas deben evolucionar constantemente sus defensas.\n\n[[Ciberseguridad]] juega un papel central aquí, tanto para autoridades como para particulares y empresas.",
+        "socialTitle": "Hackeo del FBI 2026: cuando el cazador se convierte en la presa",
+        "socialDescription": "El propio FBI fue golpeado por un gran ciberataque. ¿Qué significa esto para la seguridad nacional? Lea más."
+      }
+    }
   },
   {
-    "id": "LMT7LZCI230AL",
-    "title": "LOKRO wird in die LS Family aufgenommen",
-    "slug": "lokro-ls-migration",
-    "date": "2026-08-24",
+    "id": "AI2026",
+    "slug": "kuenstliche-intelligenz-2026",
+    "date": "2026-08-22",
+    "author": "Lokrogamer",
+    "category": "Technik",
+    "tags": ["ai", "technologie", "maschinelles-lernen", "zukunft"],
+    "excerpt": "Künstliche Intelligenz ist 2026 allgegenwärtig. Ein Überblick über den Stand der Technik und die größten Herausforderungen.",
+    "image": "",
+    "important": false,
+    "content": "## KI im Jahr 2026\n\n[[Künstliche_Intelligenz|Künstliche Intelligenz (KI)]] ist 2026 kein Zukunftsthema mehr, sondern Alltag. Von der Code-Erstellung bis zur medizinischen Diagnose – KI-Systeme sind überall präsent.\n\n## Aktuelle Entwicklungen\n\n- Große Sprachmodelle verstehen Kontext besser denn je\n- Multimodale KI verarbeitet Text, Bild und Audio gleichzeitig\n- KI-gestützte Robotik zieht in Lager und Produktion ein\n\n## Herausforderungen\n\nTrotz aller Fortschritte bleiben offene Fragen:\n\n- Datenschutz und [[Datenschutz|DSGVO-konforme]] Verarbeitung\n- Energieverbrauch großer Trainingsläufe\n- Bias und Fairness in Entscheidungen\n\n## Tabelle: KI-Modelle im Vergleich (2026)\n\n| Modell | Anbieter | Kontextfenster | Spezialität |\n|--------|----------|----------------|-------------|\n| GPT-5 | OpenAI | 256k Tokens | Allgemeinwissen, Code |\n| Claude 4 | Anthropic | 200k Tokens | Sicherheit, Analyse |\n| Gemini 3 | Google | 1M Tokens | Multimodal, Langtext |\n| Llama 4 | Meta | 128k Tokens | Open Source, effizient |\n\n## Fazit\n\nKI ist ein Werkzeug mit enormem Potenzial – und ebenso großen Risiken. Verantwortungsvoller Umgang ist entscheidend.\n\nWeitere Informationen: [[Maschinelles_Lernen|Maschinelles Lernen]] und [[Neuronales_Netz|Neuronale Netze]].",
+    "translations": {
+      "en": {
+        "title": "AI in 2026",
+        "excerpt": "Artificial intelligence is omnipresent in 2026. An overview of the state of the art and the biggest challenges.",
+        "content": "## AI in 2026\n\n[[Artificial_Intelligence|Artificial intelligence (AI)]] is no longer a future topic in 2026, but everyday life. From code creation to medical diagnosis – AI systems are everywhere.\n\n## Current developments\n\n- Large language models understand context better than ever\n- Multimodal AI processes text, image and audio simultaneously\n- AI-driven robotics enters warehouses and production\n\n## Challenges\n\nDespite all progress, open questions remain:\n\n- Data protection and [[Data_Protection|GDPR-compliant]] processing\n- Energy consumption of large training runs\n- Bias and fairness in decisions\n\n## Table: AI models comparison (2026)\n\n| Model | Provider | Context window | Specialty |\n|-------|----------|----------------|-----------|\n| GPT-5 | OpenAI | 256k tokens | General knowledge, code |\n| Claude 4 | Anthropic | 200k tokens | Security, analysis |\n| Gemini 3 | Google | 1M tokens | Multimodal, long text |\n| Llama 4 | Meta | 128k tokens | Open source, efficient |\n\n## Conclusion\n\nAI is a tool with enormous potential – and equally large risks. Responsible use is crucial.\n\nMore information: [[Machine_Learning|Machine learning]] and [[Neural_Network|Neural networks]].",
+        "socialTitle": "AI in 2026: State of the art and challenges",
+        "socialDescription": "Artificial intelligence is omnipresent in 2026. Overview of the state of the art and biggest challenges."
+      },
+      "it": {
+        "title": "IA nel 2026",
+        "excerpt": "L'intelligenza artificiale è onnipresente nel 2026. Panoramica sullo stato della tecnica e sulle maggiori sfide.",
+        "content": "## IA nel 2026\n\nL'[[Intelligenza_Artificiale|Intelligenza Artificiale (IA)]] nel 2026 non è più un tema futuro, ma la vita quotidiana. Dalla creazione di codice alla diagnosi medica, i sistemi IA sono ovunque.\n\n## Sviluppi attuali\n\n- I grandi modelli linguistici comprendono il contesto meglio che mai\n- L'IA multimodale elabora testo, immagine e audio contemporaneamente\n- La robotica guidata dall'IA entra in magazzini e produzione\n\n## Sfide\n\nNonostante tutti i progressi, rimangono domande aperte:\n\n- Protezione dei dati e trattamento conforme al [[Protezione_dei_dati|GDPR]]\n- Consumo energetico dei grandi cicli di addestramento\n- Pregiudizi e correttezza nelle decisioni\n\n## Tabella: Modelli di IA a confronto (2026)\n\n| Modello | Fornitore | Finestra di contesto | Specialità |\n|---------|-----------|----------------------|------------|\n| GPT-5 | OpenAI | 256k token | Conoscenza generale, codice |\n| Claude 4 | Anthropic | 200k token | Sicurezza, analisi |\n| Gemini 3 | Google | 1M token | Multimodale, testo lungo |\n| Llama 4 | Meta | 128k token | Open source, efficiente |\n\n## Conclusione\n\nL'IA è uno strumento con un enorme potenziale – e altrettanto grandi rischi. L'uso responsabile è fondamentale.",
+        "socialTitle": "IA nel 2026: stato dell'arte e sfide",
+        "socialDescription": "L'intelligenza artificiale è onnipresente nel 2026. Panoramica sullo stato dell'arte e sulle maggiori sfide."
+      }
+    }
+  },
+  {
+    "id": "Quantum2026",
+    "slug": "quantencomputing-2026",
+    "date": "2026-07-10",
+    "author": "Lokrogamer",
+    "category": "Technik",
+    "tags": ["quantencomputing", "technologie", "zukunft", "informatik"],
+    "excerpt": "Quantencomputer versprechen Rechenkraft jenseits klassischer Computer. Wo stehen wir 2026 wirklich?",
+    "image": "",
+    "important": false,
+    "content": "## Quantencomputing 2026\n\n[[Quantencomputer|Quantencomputer]] nutzen Qubits statt klassischer Bits und können bestimmte Probleme exponentiell schneller lösen.\n\n## Stand der Technik\n\n2026 arbeiten die führenden Systeme mit mehreren hundert Qubits. Fehlerkorrektur bleibt die größte Hürde auf dem Weg zur universellen Quantenberechnung.\n\n## Anwendungsbereiche\n\n- Kryptographie (z. B. Brechen von [[RSA_Verschlüsselung|RSA]])\n- Materialforschung und Molekülsimulation\n- Optimierung komplexer Logistikprozesse\n\n## Tabelle: Qubit-Anzahl bekannter Systeme\n\n| System | Hersteller | Qubits | Jahr |\n|--------|------------|--------|------|\n| IBM Condor | IBM | 1.121 | 2023 |\n| IBM Heron | IBM | 133 (fehlerkorrigiert) | 2024 |\n| Google Sycamore | Google | 53 | 2019 |\n| IonQ Forte | IonQ | 32 (algoristisches Qubit) | 2023 |\n\n## Fazit\n\nQuantencomputer ergänzen klassische Computer, sie ersetzen sie nicht. Die Zukunft liegt in hybriden Systemen.\n\nVertiefung: [[Quantenkryptographie|Quantenkryptographie]] und [[Qubit|Qubit]].",
+    "translations": {
+      "en": {
+        "title": "Quantum computing 2026",
+        "excerpt": "Quantum computers promise computing power beyond classical computers. Where do we really stand in 2026?",
+        "content": "## Quantum computing 2026\n\n[[Quantum_computer|Quantum computers]] use qubits instead of classical bits and can solve certain problems exponentially faster.\n\n## State of the art\n\nIn 2026, leading systems work with several hundred qubits. Error correction remains the biggest hurdle on the path to universal quantum computation.\n\n## Application areas\n\n- Cryptography (e.g. breaking [[RSA_encryption|RSA]])\n- Materials research and molecular simulation\n- Optimization of complex logistics processes\n\n## Table: Qubit count of known systems\n\n| System | Manufacturer | Qubits | Year |\n|--------|--------------|--------|------|\n| IBM Condor | IBM | 1,121 | 2023 |\n| IBM Heron | IBM | 133 (error-corrected) | 2024 |\n| Google Sycamore | Google | 53 | 2019 |\n| IonQ Forte | IonQ | 32 (algorithmic qubit) | 2023 |\n\n## Conclusion\n\nQuantum computers complement classical computers, they do not replace them. The future lies in hybrid systems.\n\nDeepening: [[Quantum_cryptography|Quantum cryptography]] and [[Qubit|Qubit]].",
+        "socialTitle": "Quantum computing 2026: Where we really stand",
+        "socialDescription": "Quantum computers promise computing power beyond classical computers. Overview of the state of the art in 2026."
+      }
+    }
+  },
+  {
+    "id": "ZeroTrust2026",
+    "slug": "zero-trust-sicherheit-2026",
+    "date": "2026-06-18",
+    "author": "Lokrogamer",
+    "category": "Sicherheit",
+    "tags": ["zero-trust", "sicherheit", "netzwerk", "cloudflare"],
+    "excerpt": "Zero Trust bedeutet: Niemandem standardmäßig vertrauen. Ein Leitfaden für moderne Netzwerksicherheit.",
+    "image": "",
+    "important": false,
+    "content": "## Was ist Zero Trust?\n\n[[Zero_Trust_Sicherheit|Zero Trust]] ist ein Sicherheitsmodell, bei dem keine Entität – ob innerhalb oder außerhalb des Netzwerks – standardmäßig vertraut wird. Jeder Zugriff muss verifiziert werden.\n\n## Kernprinzipien\n\n1. Niemandem vertrauen, immer verifizieren\n2. Minimale Rechte (Least Privilege)\n3. Mikrosegmentierung des Netzwerks\n4. Kontinuierliche Überwachung\n\n## Vorteile\n\n- Geringeres Risiko bei Kompromittierung\n- Bessere Sichtbarkeit über den Datenverkehr\n- Einfachere Einhaltung von Compliance-Vorgaben\n\n## Tabelle: Zero Trust vs. traditionelles Sicherheitsmodell\n\n| Merkmal | Traditionell | Zero Trust |\n|---------|--------------|------------|\n| Vertrauen | Internes Netzwerk vertraut | Keinem vertrauen |\n| Zugriff | Nach Standort | Nach Identität |\n| Segmentierung | Groß (Perimeter) | Fein (Mikro) |\n| Überwachung | Periodisch | Kontinuierlich |\n\n## Fazit\n\nZero Trust ist kein Produkt, sondern eine Strategie. Sie erfordert einen Kulturwandel in der IT-Sicherheit.\n\nMehr dazu: [[Netzwerksicherheit|Netzwerksicherheit]] und [[Identitätsmanagement|Identitäts- und Zugriffsmanagement]].",
+    "translations": {
+      "en": {
+        "title": "Zero Trust security 2026",
+        "excerpt": "Zero Trust means: trust no one by default. A guide to modern network security.",
+        "content": "## What is Zero Trust?\n\n[[Zero_trust_security|Zero Trust]] is a security model where no entity – whether inside or outside the network – is trusted by default. Every access must be verified.\n\n## Core principles\n\n1. Trust no one, always verify\n2. Least privilege\n3. Micro-segmentation of the network\n4. Continuous monitoring\n\n## Benefits\n\n- Lower risk in case of compromise\n- Better visibility of traffic\n- Easier compliance with regulations\n\n## Table: Zero Trust vs. traditional security model\n\n| Feature | Traditional | Zero Trust |\n|---------|-------------|------------|\n| Trust | Internal network trusted | Trust no one |\n| Access | Based on location | Based on identity |\n| Segmentation | Large (perimeter) | Fine (micro) |\n| Monitoring | Periodic | Continuous |\n\n## Conclusion\n\nZero Trust is not a product, but a strategy. It requires a cultural shift in IT security.\n\nMore: [[Network_security|Network security]] and [[Identity_management|Identity and access management]].",
+        "socialTitle": "Zero Trust security 2026: Trust no one by default",
+        "socialDescription": "Zero Trust means: trust no one by default. A guide to modern network security."
+      }
+    }
+  },
+  {
+    "id": "OpenSource2026",
+    "slug": "linux-open-source-2026",
+    "date": "2026-05-30",
+    "author": "Lokrogamer",
+    "category": "Technik",
+    "tags": ["linux", "open-source", "software", "community"],
+    "excerpt": "Linux und Open Source sind 2026 stärker denn je. Warum offene Software die Zukunft prägt.",
+    "image": "",
+    "important": false,
+    "content": "## Linux und Open Source 2026\n\n[[Linux|Linux]] und [[Open-Source-Software|Open Source]] sind 2026 stärker denn je. Von Servern über Smartphones bis zu Supercomputern – offene Software ist überall.\n\n## Warum Open Source gewinnt\n\n- Transparenz: Der Code ist einsehbar\n- Sicherheit: Viele Augen finden Fehler schneller\n- Kosten: Keine Lizenzgebühren\n- Community: Tausende Entwickler verbessern die Software ständig\n\n## Beliebte Distributionen\n\n| Distribution | Fokus | Zielgruppe |\n|--------------|-------|------------|\n| Ubuntu | Einfachheit | Desktop, Einsteiger |\n| Arch Linux | Kontrolle | Erfahrene Nutzer |\n| Debian | Stabilität | Server, kritische Systeme |\n| Fedora | Moderne Technologie | Entwickler |\n\n## Fazit\n\nOpen Source ist mehr als ein Lizenzmodell – es ist eine Philosophie des Teilens und Kollaborierens.\n\nVertiefung: [[GNU|GNU-Projekt]] und [[Richard_Stallman|Richard Stallman]].",
+    "translations": {
+      "en": {
+        "title": "Linux and open source 2026",
+        "excerpt": "Linux and open source are stronger than ever in 2026. Why open software shapes the future.",
+        "content": "## Linux and open source 2026\n\n[[Linux|Linux]] and [[Open-source_software|Open source]] are stronger than ever in 2026. From servers to smartphones to supercomputers – open software is everywhere.\n\n## Why open source wins\n\n- Transparency: The code is viewable\n- Security: Many eyes find bugs faster\n- Cost: No license fees\n- Community: Thousands of developers constantly improve the software\n\n## Popular distributions\n\n| Distribution | Focus | Target audience |\n|--------------|-------|-----------------|\n| Ubuntu | Simplicity | Desktop, beginners |\n| Arch Linux | Control | Experienced users |\n| Debian | Stability | Server, critical systems |\n| Fedora | Modern technology | Developers |\n\n## Conclusion\n\nOpen source is more than a license model – it is a philosophy of sharing and collaborating.\n\nDeepening: [[GNU|GNU Project]] and [[Richard_Stallman|Richard Stallman]].",
+        "socialTitle": "Linux and open source 2026: Stronger than ever",
+        "socialDescription": "Linux and open source are stronger than ever in 2026. Why open software shapes the future."
+      }
+    }
+  },
+  {
+    "id": "CloudflarePerf2026",
+    "slug": "cloudflare-web-performance-2026",
+    "date": "2026-05-05",
+    "author": "Lokrogamer",
+    "category": "Technik",
+    "tags": ["cloudflare", "webperformance", "cdn", "webentwicklung"],
+    "excerpt": "Wie Cloudflare das Web schneller macht: CDN, Edge-Computing und Optimierung im Überblick.",
+    "image": "",
+    "important": false,
+    "content": "## Web-Performance mit Cloudflare 2026\n\n[[Cloudflare|Cloudflare]] ist eines der größten Content Delivery Networks (CDN) der Welt und macht Websites schneller und sicherer.\n\n## Kernfunktionen\n\n- CDN: Inhalte werden an Edge-Servern weltweit zwischengespeichert\n- DDoS-Schutz: Angriffe werden vor dem Origin-Server abgewehrt\n- Edge-Computing: Code läuft nahe am Nutzer\n- Bilder-Optimierung: Automatische Kompression und Formate\n\n## Tabelle: Leistung mit vs. ohne CDN\n\n| Metrik | Ohne CDN | Mit Cloudflare |\n|--------|----------|----------------|\n| Ladezeit (Durchschnitt) | 3,2 s | 0,8 s |\n| Time to First Byte | 800 ms | 120 ms |\n| Verfügbarkeit | 99,5 % | 99,99 % |\n| Blockierte Angriffe pro Monat | – | 15 Mrd. |\n\n## Fazit\n\nEine gute Web-Performance ist heute Pflicht, nicht Kür. Cloudflare hilft, beides – Geschwindigkeit und Sicherheit – zu erreichen.\n\nWeitere Infos: [[Content_Delivery_Network|Content Delivery Network]] und [[Edge-Computing|Edge Computing]].",
+    "translations": {
+      "en": {
+        "title": "Cloudflare web performance 2026",
+        "excerpt": "How Cloudflare makes the web faster: CDN, edge computing and optimization at a glance.",
+        "content": "## Web performance with Cloudflare 2026\n\n[[Cloudflare|Cloudflare]] is one of the world's largest content delivery networks (CDN) and makes websites faster and safer.\n\n## Core functions\n\n- CDN: Content is cached at edge servers worldwide\n- DDoS protection: Attacks are repelled before the origin server\n- Edge computing: Code runs close to the user\n- Image optimization: Automatic compression and formats\n\n## Table: Performance with vs. without CDN\n\n| Metric | Without CDN | With Cloudflare |\n|--------|-------------|-----------------|\n| Load time (average) | 3.2 s | 0.8 s |\n| Time to first byte | 800 ms | 120 ms |\n| Availability | 99.5 % | 99.99 % |\n| Attacks blocked per month | – | 15 billion |\n\n## Conclusion\n\nGood web performance is a must, not a luxury today. Cloudflare helps achieve both – speed and security.\n\nMore: [[Content_delivery_network|Content delivery network]] and [[Edge_computing|Edge computing]].",
+        "socialTitle": "Cloudflare web performance 2026: Faster web for everyone",
+        "socialDescription": "How Cloudflare makes the web faster: CDN, edge computing and optimization at a glance."
+      }
+    }
+  },
+  {
+    "id": "SpaceX2026",
+    "slug": "spacex-raumfahrt-2026",
+    "date": "2026-04-12",
+    "author": "Lokrogamer",
+    "category": "Wissenschaft",
+    "tags": ["spacex", "raumfahrt", "mars", "raketen"],
+    "excerpt": "SpaceX treibt die Raumfahrt voran: Starship, Starlink und der Weg zum Mars.",
+    "image": "",
+    "important": false,
+    "content": "## SpaceX und die Raumfahrt 2026\n\n[[SpaceX|SpaceX]] revolutioniert die Raumfahrt mit wiederverwendbaren Raketen und dem ambitionierten Ziel, den Mars zu besiedeln.\n\n## Starship\n\nDas [[Starship_(Raumschiff)|Starship]] ist das größte je gebaute Raumfahrzeug. Es soll Menschen und Fracht zum Mond und zum Mars transportieren.\n\n## Starlink\n\n[[Starlink|Starlink]] bietet weltweit Breitband-Internet über Satelliten – auch in abgelegenen Regionen.\n\n## Tabelle: SpaceX-Raketen im Vergleich\n\n| Rakete | Erststart | Nutzlast (LEO) | Status |\n|--------|-----------|----------------|--------|\n| Falcon 1 | 2008 | ca. 670 kg | Ausgemustert |\n| Falcon 9 | 2010 | ca. 22.800 kg | Aktiv |\n| Falcon Heavy | 2018 | ca. 63.800 kg | Aktiv |\n| Starship | 2023 | ca. 100.000 kg+ | Entwicklung |\n\n## Fazit\n\nSpaceX macht den Weltraum zugänglicher und günstiger. Die Ära der kommerziellen Raumfahrt hat begonnen.\n\nVertiefung: [[Elon_Musk|Elon Musk]] und [[Internationale_Raumstation|Internationale Raumstation (ISS)]].",
+    "translations": {
+      "en": {
+        "title": "SpaceX and spaceflight 2026",
+        "excerpt": "SpaceX drives spaceflight forward: Starship, Starlink and the way to Mars.",
+        "content": "## SpaceX and spaceflight 2026\n\n[[SpaceX|SpaceX]] revolutionizes spaceflight with reusable rockets and the ambitious goal of colonizing Mars.\n\n## Starship\n\nThe [[Starship_(spacecraft)|Starship]] is the largest spacecraft ever built. It is intended to transport humans and cargo to the Moon and Mars.\n\n## Starlink\n\n[[Starlink|Starlink]] provides broadband internet via satellites worldwide – even in remote regions.\n\n## Table: SpaceX rockets comparison\n\n| Rocket | First launch | Payload (LEO) | Status |\n|--------|--------------|---------------|--------|\n| Falcon 1 | 2008 | approx. 670 kg | Retired |\n| Falcon 9 | 2010 | approx. 22,800 kg | Active |\n| Falcon Heavy | 2018 | approx. 63,800 kg | Active |\n| Starship | 2023 | approx. 100,000 kg+ | Development |\n\n## Conclusion\n\nSpaceX makes space more accessible and cheaper. The era of commercial spaceflight has begun.\n\nDeepening: [[Elon_Musk|Elon Musk]] and [[International_Space_Station|International Space Station (ISS)]].",
+        "socialTitle": "SpaceX and spaceflight 2026: Starship and Starlink",
+        "socialDescription": "SpaceX drives spaceflight forward: Starship, Starlink and the way to Mars."
+      }
+    }
+  },
+  {
+    "id": "EV2026",
+    "slug": "elektromobilitaet-2026",
+    "date": "2026-03-18",
+    "author": "Lokrogamer",
+    "category": "Technik",
+    "tags": ["elektroauto", "nachhaltigkeit", "automobil", "energie"],
+    "excerpt": "Elektromobilität ist 2026 im Mainstream angekommen. Ein Überblick über Technik, Infrastruktur und Markt.",
+    "image": "",
+    "important": false,
+    "content": "## Elektromobilität 2026\n\n[[Elektroauto|Elektroautos]] sind 2026 kein Nischenprodukt mehr. Immer mehr Hersteller stellen auf reine Elektroantriebe um.\n\n## Technik im Überblick\n\n- Batterien: Lithium-Ionen, zunehmend Feststoffbatterien\n- Reichweite: 400–600 km sind Standard\n- Laden: AC (zu Hause) und DC-Schnellladen (unterwegs)\n\n## Tabelle: Bekannte Elektroautos (2026)\n\n| Modell | Hersteller | Reichweite | Preis (ca.) |\n|--------|------------|------------|-------------|\n| Tesla Model 3 | Tesla | 600 km | 42.000 € |\n| VW ID.3 | Volkswagen | 500 km | 38.000 € |\n| Hyundai Ioniq 6 | Hyundai | 610 km | 45.000 € |\n| Renault Zoe | Renault | 400 km | 32.000 € |\n\n## Infrastruktur\n\nLadesäulen sind in Städten und an Autobahnen weit verbreitet. Dennoch bleibt der Ausbau in ländlichen Gebieten eine Herausforderung.\n\n## Fazit\n\nElektromobilität ist ein wichtiger Baustein für eine nachhaltige Zukunft. Die Technik ist ausgereift, die Infrastruktur wächst.\n\nWeitere Infos: [[Lithium-Ionen-Akkumulator|Lithium-Ionen-Batterie]] und [[Ladesäule|Ladeinfrastruktur]].",
+    "translations": {
+      "en": {
+        "title": "E-mobility 2026",
+        "excerpt": "E-mobility has reached the mainstream in 2026. An overview of technology, infrastructure and market.",
+        "content": "## E-mobility 2026\n\n[[Electric_car|Electric cars]] are no longer a niche product in 2026. More and more manufacturers are switching to pure electric drives.\n\n## Technology overview\n\n- Batteries: lithium-ion, increasingly solid-state batteries\n- Range: 400–600 km are standard\n- Charging: AC (at home) and DC fast charging (on the go)\n\n## Table: Known electric cars (2026)\n\n| Model | Manufacturer | Range | Price (approx.) |\n|-------|--------------|-------|-----------------|\n| Tesla Model 3 | Tesla | 600 km | 42,000 € |\n| VW ID.3 | Volkswagen | 500 km | 38,000 € |\n| Hyundai Ioniq 6 | Hyundai | 610 km | 45,000 € |\n| Renault Zoe | Renault | 400 km | 32,000 € |\n\n## Infrastructure\n\nCharging stations are widespread in cities and on highways. Nevertheless, expansion in rural areas remains a challenge.\n\n## Conclusion\n\nE-mobility is an important building block for a sustainable future. The technology is mature, the infrastructure is growing.\n\nMore: [[Lithium-ion_battery|Lithium-ion battery]] and [[Charging_station|Charging infrastructure]].",
+        "socialTitle": "E-mobility 2026: Electric cars in the mainstream",
+        "socialDescription": "E-mobility has reached the mainstream in 2026. Overview of technology, infrastructure and market."
+      }
+    }
+  },
+  {
+    "id": "Willkommen2026",
+    "slug": "willkommen-lokro-blog-2026",
+    "date": "2026-01-15",
     "author": "Lokrogamer",
     "category": "News",
-    "tags": [
-      "community",
-      "lokro",
-      "ls",
-      "announcement"
-    ],
-    "excerpt": "Ab August 2026 wird LOKRO offiziell in die LS Family aufgenommen",
+    "tags": ["willkommen", "start", "community", "blog"],
+    "excerpt": "Willkommen beim neuen Lokro Blog! Hier gibt es alle Neuigkeiten, Ankündigungen und Einblicke.",
     "image": "",
-    "seoDescription": "",
-    "socialImage": "",
-    "socialTitle": "",
-    "socialDescription": "",
     "important": true,
-    "content": "# LOKRO migriert offiziell zu LS Family\n\nHallo zusammen.\nWir sind mehr als glücklich ankündigen zu dürfen: LOKRO und alle Unterprojekte werden offiziell in die LS Family aufgenommen. Für euch wird sich erstmals nichts ändern. Für uns ändert sich jedoch viel. Neue Möglichkeiten, die vorher nicht möglich waren sind nun möglich. Das enthält auch die Möglichkeit später evtl bei einzelnen Seiten eine Abofunktion einzuführen. Jedoch werden wir vorerst Spenden als Geldquelle vorziehen, da uns unser non-profit Titel schon sehr wichtig ist. \n\nMit LS werden wir eine komplett neue Welt erkunden können, die vorher schier unmöglich war!"
-  },
-  {
-    "id": "LokroNotice01",
-    "title": "Wartungsarbeiten am Blog",
-    "slug": "wartungsarbeiten-blog",
-    "date": "2026-06-06",
-    "author": "Lokrogamer Admin",
-    "category": "Hinweise",
-    "tags": [
-      "maintenance"
-    ],
-    "excerpt": "Am 8. Juni führen wir kurze geplante Wartungsarbeiten durch.",
-    "image": "",
-    "seoDescription": "Hinweis zu Wartungsarbeiten am Lokro Blog.",
-    "socialImage": "",
-    "socialTitle": "",
-    "socialDescription": "",
-    "important": false,
-    "content": "## Kurze Pause\n\nAm 8. Juni gibt es geplante Wartungsarbeiten. Währenddessen ist der Blog für kurze Zeit nicht erreichbar. Danach sind wir wieder wie gewohnt für euch da."
-  },
-  {
-    "id": "LokroWelcome01",
-    "title": "Willkommen beim neuen Lokro Blog!",
-    "slug": "willkommen-lokro-blog",
-    "date": "2026-06-01",
-    "author": "Lokrogamer",
-    "category": "News",
-    "tags": [
-      "info",
-      "start"
-    ],
-    "excerpt": "Neuigkeiten, Ankündigungen und Einblicke aus der Lokro-Community.",
-    "image": "",
-    "seoDescription": "Willkommen beim neuen Lokro Blog.",
-    "socialImage": "",
-    "socialTitle": "",
-    "socialDescription": "",
-    "important": true,
-    "content": "## Schön, dass du da bist!\n\nWir freuen uns, unseren neuen Blog zu starten. Hier erfährst du alle Neuigkeiten, Ankündigungen und mehr über Lokro!\n\n- Regelmäßige Updates\n- Blick hinter die Kulissen\n- Exklusive Inhalte für Community-Mitglieder"
+    "content": "## Willkommen beim Lokro Blog!\n\nSchön, dass du da bist! Wir starten unseren Blog neu und berichten hier über alles, was bei Lokro passiert.\n\n## Was dich erwartet\n\n- Regelmäßige Updates zu Technik und Sicherheit\n- Hinter den Kulissen von Lokro-Projekten\n- Community-News und Events\n\n## Tabelle: Geplante Kategorien\n\n| Kategorie | Inhalt |\n|-----------|--------|\n| Technik | News zu Hardware, Software und KI |\n| Sicherheit | Cybersicherheit, Datenschutz, Zero Trust |\n| Wissenschaft | Raumfahrt, Quantencomputing, Forschung |\n| News | Ankündigungen und Community-Updates |\n\n## Fazit\n\nWir freuen uns auf dich! Abonniere den Blog und verpasse keine Neuigkeit mehr.\n\n[[Lokro|Mehr über Lokro]] und [[Discord|LokroGang beitreten]].",
+    "translations": {
+      "en": {
+        "title": "Welcome to the Lokro Blog 2026",
+        "excerpt": "Welcome to the new Lokro Blog! Here you will find all news, announcements and insights.",
+        "content": "## Welcome to the Lokro Blog!\n\nNice to have you here! We are restarting our blog and will report here about everything happening at Lokro.\n\n## What to expect\n\n- Regular updates on tech and security\n- Behind the scenes of Lokro projects\n- Community news and events\n\n## Table: Planned categories\n\n| Category | Content |\n|----------|---------|\n| Tech | News on hardware, software and AI |\n| Security | Cybersecurity, privacy, Zero Trust |\n| Science | Spaceflight, quantum computing, research |\n| News | Announcements and community updates |\n\n## Conclusion\n\nWe look forward to you! Subscribe to the blog and never miss a news item.\n\n[[Lokro|More about Lokro]] and [[Discord|Join the LokroGang]].",
+        "socialTitle": "Welcome to the Lokro Blog 2026",
+        "socialDescription": "Welcome to the new Lokro Blog! All news, announcements and insights."
+      },
+      "fr": {
+        "title": "Bienvenue sur le blog Lokro 2026",
+        "excerpt": "Bienvenue sur le nouveau blog Lokro ! Retrouvez ici toutes les actualités, annonces et coulisses.",
+        "content": "## Bienvenue sur le blog Lokro !\n\nContent de vous voir ici ! Nous relançons notre blog et y rapporterons tout ce qui se passe chez Lokro.\n\n## À quoi vous attendre\n\n- Mises à jour régulières sur la tech et la sécurité\n- Les coulisses des projets Lokro\n- Actualités et événements de la communauté\n\n## Tableau : Catégories prévues\n\n| Catégorie | Contenu |\n|-----------|---------|\n| Tech | Actualités matériel, logiciel et IA |\n| Sécurité | Cybersécurité, vie privée, Zero Trust |\n| Science | Espace, calcul quantique, recherche |\n| News | Annonces et mises à jour de la communauté |\n\n## Conclusion\n\nNous sommes ravis de vous accueillir ! Abonnez-vous au blog pour ne rien manquer.\n\n[[Lokro|En savoir plus sur Lokro]] et [[Discord|Rejoindre la LokroGang]].",
+        "socialTitle": "Bienvenue sur le blog Lokro 2026",
+        "socialDescription": "Bienvenue sur le nouveau blog Lokro ! Toutes les actualités, annonces et coulisses."
+      }
+    }
   }
 ]

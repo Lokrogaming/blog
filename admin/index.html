@@ -1,8 +1,127 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow, noarchive"><title>Blog-Editor · Lokro</title><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="editor.css"></head>
-<body><div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
-<header class="site-header shell glass"><a class="brand" href="../index.html"><span class="brand-mark">L</span><span><b>Blog-Editor</b><small>LOKRO</small></span></a><nav><a href="../index.html">Website</a><button id="download" class="button compact" type="button">blogs.json exportieren</button></nav></header>
-<main class="shell editor-shell"><section class="editor-head"><div><p class="eyebrow">NO-CODE VERWALTUNG</p><h1>Beiträge verwalten</h1><p class="muted">Änderungen werden lokal im Browser gespeichert. Exportiere anschließend <code>blogs.json</code> und ersetze damit <code>data/blogs.json</code> in deinem Repository.</p></div><div class="head-actions"><label class="button compact file-button">JSON importieren<input id="import" type="file" accept="application/json"></label><button id="newPost" class="button compact" type="button">+ Neuer Beitrag</button></div></section>
-<section class="editor-layout"><aside class="post-manager glass"><div class="manager-top"><b>Deine Beiträge</b><button id="reset" class="quiet" type="button" title="Lokale Entwürfe verwerfen">Zurücksetzen</button></div><div id="postList"></div></aside>
-<section class="workspace"><form id="editor" class="editor-form glass"><div class="form-top"><h2 id="formTitle">Neuer Beitrag</h2><div><button id="delete" class="quiet danger" type="button" hidden>Löschen</button><button class="button compact" type="submit">Speichern</button></div></div><div class="form-grid"><label>Beitrags-ID <small>(nur Buchstaben/Zahlen)</small><input id="id" required pattern="[A-Za-z0-9]+" placeholder="z. B. LokroNews01"></label><label>URL / Slug<input id="slug" required placeholder="wird automatisch erzeugt"></label><label>Titel<input id="title" required placeholder="Ein aussagekräftiger Titel"></label><label>Datum<input id="date" type="date" required></label><label>Autor<input id="author" required value="Lokrogamer"></label><label>Kategorie<input id="category" list="categories" placeholder="z. B. News"><datalist id="categories"><option>News</option><option>Events</option><option>Hinweise</option></datalist></label><label>Tags <small>(mit Komma trennen)</small><input id="tags" placeholder="community, event"></label></div><label>Kurzbeschreibung<input id="excerpt" maxlength="190" placeholder="Erscheint in der Beitragsübersicht"></label><div class="form-grid"><label>Headerbild-URL <small>(optional)</small><input id="image" type="url" placeholder="https://…"></label><label>SEO-Beschreibung <small>(optional)</small><input id="seoDescription" maxlength="160" placeholder="Für Suchmaschinen"></label><label>Social-Bild-URL <small>(Open Graph / Discord)</small><input id="socialImage" type="url" placeholder="https://…"></label><label>Social-Titel <small>(optional)</small><input id="socialTitle" maxlength="90" placeholder="Titel der Link-Vorschau"></label></div><label>Social-Beschreibung <small>(optional)</small><input id="socialDescription" maxlength="160" placeholder="Text der Link-Vorschau"></label><label class="check"><input id="important" type="checkbox"> Als wichtig markieren</label><div class="content-editor"><div class="editor-toolbar"><button type="button" data-wrap="**|**" title="Fett"><b>B</b></button><button type="button" data-wrap="*|*" title="Kursiv"><i>I</i></button><button type="button" data-prefix="## " title="Überschrift">H2</button><button type="button" data-prefix="- " title="Liste">Liste</button><button type="button" data-wrap="[Linktext](https://)|" title="Link">Link</button><span>Markdown unterstützt Bilder: ![Beschreibung](https://…)</span></div><label>Inhalt<textarea id="content" required rows="17" placeholder="Schreibe deinen Beitrag …"></textarea></label></div><p class="reading">Geschätzte Lesezeit: <b id="readingTime">1 Min.</b></p></form><section class="preview glass"><div class="preview-heading"><b>Live-Vorschau</b><a id="openPreview" target="_blank" rel="noreferrer">Detailseite öffnen ↗</a></div><article id="previewContent"></article></section></section></section>
-</main><div id="toast" role="status"></div><script type="module" src="editor.js"></script></body></html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Blog-Editor · Lokro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="editor.css">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <header class="site-header shell glass">
+    <a class="brand" href="../index.html" aria-label="Lokro Blog-Editor Startseite"><span class="brand-mark">L</span><span><b>Blog-Editor</b><small>LOKRO</small></span></a>
+    <nav>
+      <a href="../index.html">Website</a>
+      <button id="download" class="button primary compact" type="button">blogs.json exportieren</button>
+      <label class="button compact file-button" style="margin-left:8px">JSON importieren<input id="import" type="file" accept="application/json" style="display:none"></label>
+    </nav>
+  </header>
+  <main class="shell editor-shell">
+    <section class="editor-head glass chamfer">
+      <div>
+        <p class="eyebrow">NO-CODE VERWALTUNG</p>
+        <h1>Beiträge verwalten</h1>
+        <p class="muted">Änderungen werden lokal im Browser gespeichert. Exportiere anschließend <code>blogs.json</code> und ersetze damit <code>data/blogs.json</code> in deinem Repository.</p>
+      </div>
+      <div class="head-actions">
+        <button id="newPost" class="button primary compact" type="button">+ Neuer Beitrag</button>
+        <button id="reset" class="button compact quiet" type="button" title="Lokale Entwürfe verwerfen">Zurücksetzen</button>
+      </div>
+    </section>
+    <section class="editor-layout">
+      <aside class="post-manager glass chamfer">
+        <div class="manager-top">
+          <b>Deine Beiträge</b>
+          <div id="langSwitcherAdmin" class="lang-switcher" style="margin-left:12px;display:none;"></div>
+        </div>
+        <div id="postList"></div>
+      </aside>
+      <section class="workspace">
+        <form id="editor" class="editor-form glass chamfer">
+          <div class="form-top">
+            <h2 id="formTitle">Neuer Beitrag</h2>
+            <div>
+              <button id="delete" class="button compact quiet danger" type="button" hidden>Löschen</button>
+              <button class="button primary compact" type="submit">Speichern</button>
+            </div>
+          </div>
+          <div class="form-grid">
+            <label>Beitrags-ID <small>(nur Buchstaben/Zahlen)</small><input id="id" required pattern="[A-Za-z0-9]+" placeholder="z. B. LokroNews01"></label>
+            <label>URL / Slug <small>(wird automatisch erzeugt)</small><input id="slug" required placeholder="wird automatisch erzeugt"></label>
+            <label>Titel <small>(Standardsprache / Default)</small><input id="title" required placeholder="Ein aussagekräftiger Titel"></label>
+            <label>Datum <input id="date" type="date" required></label>
+            <label>Autor <input id="author" required value="Lokrogamer"></label>
+            <label>Kategorie <input id="category" list="categories" placeholder="z. B. News"><datalist id="categories"><option>News</option><option>Technik</option><option>Sicherheit</option><option>Wissenschaft</option><option>Hinweise</option><option>Events</option></datalist></label>
+            <label>Tags <small>(mit Komma trennen)</small><input id="tags" placeholder="community, event, sicherheit"></label>
+          </div>
+          <label>Kurzbeschreibung (Excerpt) <small>(max. 190 Zeichen, erscheint in der Übersicht)</small><input id="excerpt" maxlength="190" placeholder="Erscheint in der Beitragsübersicht"></label>
+          <div class="form-grid">
+            <label>Headerbild-URL <small>(optional)</small><input id="image" type="url" placeholder="https://…"></label>
+            <label>SEO-Beschreibung <small>(optional, max. 160 Zeichen)</small><input id="seoDescription" maxlength="160" placeholder="Für Suchmaschinen"></label>
+            <label>Social-Bild-URL (Open Graph) <small>(optional)</small><input id="socialImage" type="url" placeholder="https://…"></label>
+            <label>Social-Titel <small>(optional, max. 90 Zeichen)</small><input id="socialTitle" maxlength="90" placeholder="Titel der Link-Vorschau"></label>
+          </div>
+          <label>Social-Beschreibung <small>(optional, max. 160 Zeichen)</small><input id="socialDescription" maxlength="160" placeholder="Text der Link-Vorschau"></label>
+          <label class="check"><input id="important" type="checkbox"> Als wichtig markieren</label>
+
+          <div class="content-section glass chamfer" style="margin-top:22px;padding:18px;border:1px solid var(--line);background:var(--bg-elev-2);">
+            <div class="content-section-head" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+              <div>
+                <p class="eyebrow" style="margin:0">Inhalt (Markdown + Tabellen)</p>
+                <p class="muted" style="margin:2px 0 0;font-size:12px">Verwende [[Wikipedia-Link]] für Wikipedia-Verweise und |Tabelle| für Tabellen.</p>
+              </div>
+              <div class="toolbar-btns" style="display:flex;gap:6px;">
+                <button type="button" class="button compact" data-wrap="|" title="Fett">**</button>
+                <button type="button" class="button compact" data-wrap="*" title="Kursiv">*</button>
+                <button type="button" class="button compact" data-wrap="`" title="Code">`</button>
+                <button type="button" class="button compact" data-prefix="# " title="Überschrift">#</button>
+                <button type="button" class="button compact" data-prefix="- " title="Liste">-</button>
+                <button type="button" class="button compact" id="insertTable" title="Tabelle einfügen">Tabelle</button>
+                <button type="button" class="button compact" id="insertWiki" title="Wikipedia-Link [[Seite]]">[[Wiki]]</button>
+              </div>
+            </div>
+            <textarea id="content" rows="16" placeholder="Schreibe deinen Beitrag hier in Markdown …
+
+Beispiel für eine Tabelle:
+
+| Spalte 1 | Spalte 2 | Spalte 3 |
+|----------|----------|----------|
+| Wert A   | Wert B   | Wert C   |
+
+Beispiel für einen Wikipedia-Link:
+
+[[Künstliche_Intelligenz|KI]] erklärt.
+"></textarea>
+            <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+              <span class="muted" style="font-size:12px;font-family:JetBrains Mono,monospace">Lesezeit: <b id="readingTime">0</b> Min.</span>
+              <a id="openPreview" class="button compact" target="_blank" rel="noopener" style="display:none">Live-Vorschau öffnen</a>
+            </div>
+          </div>
+
+          <div class="translations-section" style="margin-top:24px;">
+            <h3 style="font-family:Space Grotesk,sans-serif;font-size:17px;margin-bottom:10px;color:var(--fg)">Übersetzungen</h3>
+            <p class="muted" style="font-size:12px;margin-bottom:10px">Füge Übersetzungen für weitere Sprachen hinzu. Die Standardsprache (de) wird als Fallback genutzt.</p>
+            <div id="translationsList" style="display:grid;gap:10px;"></div>
+            <div style="margin-top:10px;">
+              <select id="transLangSelect" style="width:170px;padding:9px;border:1px solid var(--line);background:var(--bg-elev-2);color:var(--fg);border-radius:9px;font:inherit;font-size:13px"></select>
+              <button id="addTranslation" class="button compact" type="button">Übersetzung hinzufügen</button>
+            </div>
+          </div>
+
+          <div id="preview" class="preview glass chamfer" style="margin-top:22px;display:none;">
+            <div class="preview-heading"><h3>Live-Vorschau</h3><button id="togglePreview" class="button compact quiet" type="button">Ausblenden</button></div>
+            <div id="previewContent"></div>
+          </div>
+        </form>
+      </section>
+    </section>
+  </main>
+  <div id="toast" role="status"></div>
+  <script type="module" src="editor.js"></script>
+</body>
+</html>

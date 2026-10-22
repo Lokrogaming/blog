@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Neuigkeiten, Events und Einblicke von Lokro.">
   <title>Blogs · Lokro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -15,12 +18,12 @@
   </header>
   <main class="shell">
     <section class="hero glass">
-      <p class="eyebrow">LOKRO · NEWS & COMMUNITY</p>
+      <p class="eyebrow">LOKRO · NEWS &amp; COMMUNITY</p>
       <h1>Alles, was bei <span>Lokro</span> passiert.</h1>
       <p class="lead">Ankündigungen, Community-Events und Einblicke an einem Ort.</p>
-      <div class="hero-actions"><a class="button" href="#beitraege">Beiträge entdecken</a></div>
+      <div class="hero-actions"><a class="button primary" href="#beitraege">Beiträge entdecken</a></div>
     </section>
-    <section class="controls" aria-label="Beiträge filtern">
+    <section class="controls" id="controls" aria-label="Beiträge filtern">
       <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Beiträge durchsuchen …" autocomplete="off"></label>
       <select id="categoryFilter" aria-label="Kategorie auswählen"><option value="">Alle Kategorien</option></select>
       <div id="tagFilters" class="tag-filters" aria-label="Tags filtern"></div>
