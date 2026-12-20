@@ -37,7 +37,6 @@
     html[data-theme="dark"] .callout { color:#c2c7d0; border-color:rgba(132,151,226,.24); background:linear-gradient(135deg,rgba(92,115,207,.12),rgba(92,115,207,.035)); }
     html[data-theme="dark"] #gate-card > div { background:rgba(25,28,32,.96)!important; border-color:rgba(255,255,255,.13)!important; }
     html[data-theme="dark"] #gate-card h2 { color:#f2f3f5!important; }
-    html[data-theme="dark"] #gated-content { background:rgba(255,255,255,.035)!important; border-color:rgba(255,255,255,.12)!important; }
     html[data-theme="dark"] #form-modal .modal-panel { background:#191c20!important; border-color:rgba(255,255,255,.14)!important; }
     html[data-theme="dark"] #form-modal .modal-panel > div:nth-child(2) { background:#17191d; }
     .mono { font-family:'DM Mono',monospace; }
@@ -54,7 +53,7 @@
     .article-copy li { padding-left:.35rem; margin:.25rem 0; }
     .article-copy li::marker { color:var(--acid); }
     .callout { border:1px solid rgba(52,72,140,.18); background:linear-gradient(135deg,rgba(52,72,140,.055),rgba(52,72,140,.015)); border-radius:1rem; padding:1.2rem 1.35rem; margin:1.6rem 0; color:#555a66; line-height:1.75; }
-    .locked #article-placeholder { filter:blur(8px); opacity:.42; pointer-events:none; user-select:none; }
+    .locked #article-body { filter:blur(8px); opacity:.42; pointer-events:none; user-select:none; }
     .locked #gated-content { max-height:780px; overflow:hidden; }
     .locked #gate-card { display:grid; }
     .unlocked #gate-card { display:none; }
@@ -68,7 +67,7 @@
     @media(max-width:640px) { .hero-card { min-height:36rem; border-radius:1rem; } .locked #gated-content { max-height:680px; } .article-copy p { font-size:1rem; } }
   </style>
 </head>
-<body class="locked" data-locked="true">
+<body class="unlocked" data-locked="false">
   <div class="grain"></div>
   <header class="relative bg-[#f6f5f2]">
     <nav class="mx-auto flex max-w-[1600px] items-center justify-between px-5 py-5 sm:px-8 lg:py-7">
@@ -76,6 +75,7 @@
         <span class="h-3 w-3 rounded-[3px] bg-[#17181b]"></span>
         <span><span class="block text-sm font-semibold tracking-[-.02em]">LOKRO LAB</span><span class="mono block text-[9px] tracking-[.16em] text-black/45">DIY CONTROLLER NOTES</span></span>
       </a>
+      <div class="hidden items-center gap-7 text-sm text-black/55 md:flex"><a class="transition hover:text-black" href="#bauplan">Bauplan</a><a class="transition hover:text-black" href="flx4-led-support.html">LEDs</a><a class="transition hover:text-black" href="flx4-input-reference.html">MIDI Map</a><a class="transition hover:text-black" href="#setup">Loslegen</a></div>
       <div class="flex items-center gap-2 sm:gap-3">
         <button id="theme-toggle" type="button" class="mono inline-flex items-center gap-2 rounded-full border border-black/15 px-3 py-2 text-[11px] tracking-wide text-black/75 transition hover:border-acid hover:text-acid" aria-pressed="false" aria-label="Dark mode aktivieren" title="Dark mode aktivieren"><span id="theme-icon" aria-hidden="true">☾</span><span id="theme-label">Dark</span></button>
         <a href="#gated-content" class="mono rounded-full border border-black/15 px-4 py-2 text-[11px] tracking-wide text-black/75 transition hover:border-acid hover:text-acid">BUILD LOG <span class="ml-2 text-acid">↗</span></a>
@@ -97,31 +97,151 @@
   </header>
 
   <main>
-    <section class="mx-auto max-w-[1000px] px-5 py-14 sm:px-8 sm:py-20">
-      <div id="gated-content" class="relative min-h-[610px] overflow-hidden rounded-3xl border border-black/10 bg-white/75 p-6 shadow-sm sm:min-h-[660px] sm:p-10">
-        <div id="article-placeholder" aria-hidden="true" class="space-y-8 py-4 opacity-50">
-          <div class="h-2 w-28 rounded bg-black/10"></div>
-          <div class="space-y-3"><div class="h-8 w-4/5 rounded bg-black/10"></div><div class="h-8 w-2/3 rounded bg-black/10"></div></div>
-          <div class="space-y-3"><div class="h-3 w-full rounded bg-black/10"></div><div class="h-3 w-[94%] rounded bg-black/10"></div><div class="h-3 w-[88%] rounded bg-black/10"></div><div class="h-3 w-[72%] rounded bg-black/10"></div></div>
-          <div class="grid gap-4 sm:grid-cols-2"><div class="h-28 rounded-2xl bg-black/[.06]"></div><div class="h-28 rounded-2xl bg-black/[.06]"></div></div>
-          <div class="space-y-3"><div class="h-3 w-full rounded bg-black/10"></div><div class="h-3 w-[91%] rounded bg-black/10"></div><div class="h-3 w-[77%] rounded bg-black/10"></div></div>
-          <div class="h-36 rounded-2xl bg-black/[.06]"></div>
+    <section class="mx-auto grid max-w-7xl gap-12 px-5 py-12 sm:px-8 lg:grid-cols-[220px_minmax(0,760px)] lg:gap-20 lg:py-20">
+      <aside class="hidden lg:block">
+        <div class="sticky top-8">
+          <p class="mono mb-4 text-[10px] uppercase tracking-[.18em] text-black/35">IN DIESEM GUIDE</p>
+          <nav class="space-y-3 border-l border-black/10 pl-4 text-sm text-black/45"><a class="block hover:text-acid" href="#bauplan">01 — Was du baust</a><a class="block hover:text-acid" href="#signalweg">02 — Der Signalweg</a><a class="block hover:text-acid" href="#midi">03 — MIDI verstehen</a><a class="block hover:text-acid" href="#mapping">04 — Eingaben mappen</a><a class="block hover:text-acid" href="#lenkung">05 — Jogwheel-Lenkung</a><a class="block hover:text-acid" href="#setup">06 — Einrichtung</a><a class="block hover:text-acid" href="#fehler">07 — Fehler suchen</a><a class="block hover:text-acid" href="#led-feedback">08 — LED-Feedback</a></nav>
+          <div class="mt-8 rounded-xl border border-black/10 bg-black/[.025] p-4"><span class="mono text-[9px] uppercase tracking-[.15em] text-acid">OPEN SOURCE MINDSET</span><p class="mt-2 text-xs leading-5 text-black/45">Jeder Schritt soll nachvollziehbar und veränderbar sein.</p></div>
         </div>
+      </aside>
+
+      <div id="gated-content" class="relative min-w-0">
+        <article id="article-body" class="article-copy">
+          <div class="mb-8 flex items-center gap-3"><span class="mono rounded-md border border-black/10 px-2 py-1 text-[9px] uppercase tracking-[.16em] text-black/45">BUILD GUIDE</span><span class="mono text-[9px] text-black/30">LESEZEIT · 8 MIN</span></div>
+          <p class="!text-xl !leading-8 !text-black/75">Ein DJ-Controller sendet bereits eine Menge brauchbarer Steuersignale. Das Projekt macht daraus Eingaben, die ein PC-Spiel als Controller versteht. Es ist kein Umbau am FLX4 nötig: Die Brücke läuft als normale Windows-Anwendung zwischen MIDI-Eingang und Spiel.</p>
+
+          <h2 id="bauplan"><span class="mono mr-3 align-middle text-sm text-acid">01</span>Was wir hier eigentlich bauen</h2>
+          <p>LOKRO Connect ist ein kleiner Übersetzer. Auf der einen Seite steht der <strong>Pioneer DJ DDJ-FLX4</strong>, der Jogwheel-Bewegungen, Fader-Stände und Button-Drücke als MIDI-Meldungen an den PC schickt. Auf der anderen Seite steht ein Spiel wie Forza Horizon 5 oder The Crew 2, das einen Xbox-kompatiblen Controller erwartet. Dazwischen sitzt Python und übersetzt die eine Sprache in die andere.</p>
+          <p>Der Aufbau ist absichtlich einfach gehalten: Kein Eingriff in Spieldateien, keine Speicher-Manipulation und keine Makros. Ein echter Controller-Input wird durch einen virtuellen Controller oder ersatzweise durch normale Tastendrücke repräsentiert. Das Spiel bekommt also dieselbe Art von Signal wie von einem USB-Gamepad.</p>
+          <div class="callout"><strong class="text-acid">Die Idee in einem Satz:</strong> MIDI lesen → Eingaben interpretieren → Gamepad- oder Tastaturzustand setzen → in einem kurzen Takt wiederholen.</div>
+          <p>Der FLX4 ist keine Lenkrad-Hardware: Das Jogwheel liefert keine absolute Lenkradposition und kein Force Feedback. Der Prototyp behandelt Drehbewegungen deshalb als relative Lenkkommandos. Drehen nach links baut Lenkeinschlag nach links auf, Drehen nach rechts baut ihn wieder ab oder lenkt nach rechts. Der Tempo-Fader wird um seine Mittelstellung in Gas und Rückwärts/Bremse aufgeteilt.</p>
+
+          <h2 id="signalweg"><span class="mono mr-3 align-middle text-sm text-acid">02</span>Der Signalweg — vom Finger bis zum Auto</h2>
+          <p>Der Controller ist per USB angeschlossen. Windows stellt ihn als MIDI-Eingabegerät bereit. Das Script öffnet genau diesen Eingang über die <strong>Windows Multimedia MIDI API (WinMM)</strong>. Sobald ein MIDI-Paket eintrifft, zerlegt der Callback die vier relevanten Bytes: Status, Kanal, Steuerelement-Nummer und Wert.</p>
+          <ol>
+            <li><strong>Hardware:</strong> Du bewegst das Jogwheel, schiebst den Fader oder drückst eine Taste.</li>
+            <li><strong>MIDI:</strong> Der FLX4 sendet eine Note- oder Control-Change-Meldung (CC) über USB.</li>
+            <li><strong>Callback:</strong> Windows ruft unser kleines MIDI-Empfangs-Callback auf.</li>
+            <li><strong>Event-Queue:</strong> Der Callback legt nur ein kompaktes Ereignis in eine Warteschlange. Die eigentliche Berechnung läuft in der Hauptschleife.</li>
+            <li><strong>Mapping:</strong> Das Script entscheidet, ob das Ereignis lenkt, Gas gibt, bremst oder einen Button hält.</li>
+            <li><strong>Ausgabe:</strong> vgamepad setzt den Zustand eines virtuellen Xbox-Controllers. Parallel sendet MIDI-Out LED-Feedback an den FLX4; wenn vgamepad nicht verfügbar ist, kann der Keyboard-Modus Tasten senden.</li>
+            <li><strong>Spiel:</strong> Das fokussierte Spiel liest den Zustand über seine normale Eingabe-Schnittstelle ein.</li>
+          </ol>
+          <p>Die Trennung zwischen Callback und Hauptschleife ist wichtig. MIDI-Callbacks sollten kurz bleiben: Wenn dort lang gerechnet oder auf einen Treiber gewartet wird, kann die Eingabe hängen. Das war besonders beim kapazitiven Jogwheel-Touch relevant. Deshalb filtert die Brücke Touch-Meldungen weg und fasst im Callback nur die CCs und Notes an, die das Mapping wirklich braucht.</p>
+          <pre>DDJ-FLX4 ──USB/MIDI──▶ WinMM Callback ──▶ Event Queue
+                                              │
+                                              ▼
+                                      Mapping + Update-Loop
+                                      (ca. alle 20 ms)
+                                              │
+                              ┌───────────────┴──────────────┐
+                              ▼                              ▼
+                     Virtuelles Xbox-Pad              Tastatur-Fallback
+                       vgamepad/ViGEmBus                 SendInput
+                              └───────────────┬──────────────┘
+                                              ▼
+                                         PC-Spiel</pre>
+
+          <h2 id="midi"><span class="mono mr-3 align-middle text-sm text-acid">03</span>MIDI lesen, ohne Magie</h2>
+          <p>MIDI ist ein Nachrichtenformat, kein Audio. Für einen Button enthält eine typische Nachricht einen Befehl und eine Note-Nummer. <code>Note On</code> mit einem Wert größer 0 bedeutet gedrückt; <code>Note Off</code> oder <code>Note On</code> mit Wert 0 bedeutet losgelassen. Diese Unterscheidung macht es möglich, Buttons wirklich zu halten.</p>
+          <p>Regler senden in der Regel <code>Control Change</code> (CC). Ein CC hat eine Nummer und einen Wert zwischen 0 und 127. Beim FLX4 kommen die Decks auf unterschiedlichen MIDI-Kanälen an. Das Script nimmt standardmäßig Deck 2 — Kanal 2 im menschlichen Zählformat, also Kanalindex 1 im MIDI-Byte — und ignoriert unnötige Nachrichten anderer Deck-Regler. Die FX-Notes 0 und 4 können dagegen kanalübergreifend erfasst werden.</p>
+          <h3>Jogwheel: relative Schritte statt fester Winkel</h3>
+          <p>Der Jogwheel-Rand meldet relative Drehschritte über <code>CC 33</code>. Der neutralähnliche Richtungswert liegt bei <code>0x40</code> beziehungsweise dezimal 64. Das Script bildet den Schritt als <code>delta = wert - 64</code>: Werte über 64 drehen in eine Richtung, Werte darunter in die andere. Jede Bewegung addiert einen kleinen Betrag zur gespeicherten Lenkung.</p>
+          <pre>delta = midi_wert - 64
+lenkung = begrenze(lenkung + delta × empfindlichkeit, -1.0, +1.0)</pre>
+          <p>Das ist ein „Rate Controller“: Die Geschwindigkeit, mit der du drehst, steuert die Änderung der Lenkung; nach dem Loslassen bleibt die Lenkung stehen. Eine optionale Rückstellung kann den gespeicherten Wert langsam zur Mitte bringen. Standardmäßig ist sie aus, damit der Controller nicht von selbst zurücklenkt.</p>
+          <h3>Fader: hoch ist Gas, tief ist Rückwärts</h3>
+          <p>Der Tempo-Fader liefert einen 14-Bit-Wert aus zwei CC-Teilen: einem groben 7-Bit-Wert und einem feineren Zusatzwert. Im gemessenen Aufbau liegt der obere Anschlag nahe 0, die Mittelmarkierung bei rund 8192 und der untere Anschlag bei 16383. Um die Mitte gibt es eine kleine Totzone. Oberhalb davon wird Gas proportional gesetzt, unterhalb Rückwärts/Bremse. Genau auf der 0-Markierung bleibt beides neutral.</p>
+          <p>Das 14-Bit-Signal hat viel feinere Abstufungen als ein einzelner MIDI-CC. vgamepad erwartet bei Triggern wiederum einen analogen Wert von 0 bis 255. Die Brücke normiert also jede Seite des Faders auf 0.0 bis 1.0 und rechnet anschließend auf den Trigger-Bereich um.</p>
+          <h3>Notes: kurzer Schaltimpuls oder gehaltene Taste</h3>
+          <p>Bei der ursprünglichen Forza-Schaltung werden Note 0 und Note 4 als kurzer Tastimpuls gesendet: Note 0 schaltet hoch, Note 4 herunter. Im Crew-2-Script lassen sich Notes den Face-Buttons A, B, X und Y zuweisen. Ein Button bleibt aktiv, solange die zugewiesene Note gedrückt ist; beim Note-off wird der Button freigegeben. Eine Note kann auch mehr als einem Button zugeordnet werden.</p>
+
+          <h2 id="mapping"><span class="mono mr-3 align-middle text-sm text-acid">04</span>Das Mapping: MIDI wird zu Gamepad</h2>
+          <p>Ein Mapping besteht aus einer Quelle — etwa Deck 2, CC 33 — und einer Aktion — etwa X-Achse des linken Analogsticks. Die Werte werden vor der Ausgabe umgerechnet und begrenzt. Das aktuelle Rennspiel-Profil nutzt diese Zuordnung:</p>
+          <div class="my-7 overflow-hidden rounded-2xl border border-black/10">
+            <div class="grid grid-cols-[1fr_1fr] border-b border-black/10 bg-black/[.04] px-4 py-3 mono text-[9px] uppercase tracking-[.16em] text-black/40"><span>FLX4-Eingabe</span><span>Game-Ausgabe</span></div>
+            <div class="grid grid-cols-[1fr_1fr] gap-3 border-b border-black/[.06] px-4 py-3 text-sm"><span>Jogwheel-Rand · CC 33</span><span class="text-acid">Linker Stick · X</span></div>
+            <div class="grid grid-cols-[1fr_1fr] gap-3 border-b border-black/[.06] bg-black/[.02] px-4 py-3 text-sm"><span>Tempo-Fader · CC 0/32</span><span class="text-acid">RT Gas / LT Rückwärts</span></div>
+            <div class="grid grid-cols-[1fr_1fr] gap-3 border-b border-black/[.06] px-4 py-3 text-sm"><span>Play/Pause · Note 11</span><span class="text-acid">Handbremse / A im Profil</span></div>
+            <div class="grid grid-cols-[1fr_1fr] gap-3 border-b border-black/[.06] bg-black/[.02] px-4 py-3 text-sm"><span>FX-Button · Note 0</span><span class="text-acid">Gang hoch / B im Profil</span></div>
+            <div class="grid grid-cols-[1fr_1fr] gap-3 px-4 py-3 text-sm"><span>FX-Button · Note 4</span><span class="text-acid">Gang runter / X im Profil</span></div>
+          </div>
+          <p>Das Face-Button-Mapping im Crew-2-Script ist per Kommandozeile einstellbar. Als Beispiel: <code>--bind-a 11 --bind-b 0 --bind-x 4 --bind-y 5</code>. Das Script legt die vier Xbox-Buttons als gehaltene Zustände an. Im Keyboard-Fallback werden entsprechend die Buchstabentasten A, B, X und Y gehalten. Für Spiele ist der analoge Gamepad-Modus klar besser, besonders bei Lenkung und Gas.</p>
+          <p>Das virtuelle Gamepad wird über <strong>vgamepad</strong> angesprochen. Auf Windows stellt der ViGEmBus-Treiber dafür ein Gerät bereit, das Spiele als Xbox-Controller erkennen können. Die Brücke setzt nicht nur einmal einen Tastendruck ab, sondern aktualisiert regelmäßig den kompletten Zustand: Stick, Trigger und Buttons. Dadurch können analoge Werte sauber abgestuft werden.</p>
+
+          <h2 id="lenkung"><span class="mono mr-3 align-middle text-sm text-acid">05</span>Warum das Jogwheel fein lenkt — und trotzdem scharf werden kann</h2>
+          <p>Ein DJ-Jogwheel dreht sich weit über eine Vierteldrehung hinaus. Wenn schon wenige Schritte den Stick an den Anschlag schicken, ist der Controller praktisch unbrauchbar. Deshalb wird der integrierte Lenkzustand mit einem Empfindlichkeitsfaktor aufgebaut. Ein kleinerer Faktor heißt: Du musst weiter drehen, um denselben gespeicherten Winkel zu erreichen.</p>
+          <p>Vor der Gamepad-Ausgabe formen wir den normalisierten Wert mit einer weichen S-Kurve (Smoothstep). Sehr kleine Bewegungen bleiben kontrollierbar; mit zunehmendem Ausschlag wächst die Wirkung stärker. Am Rand kommt trotzdem der volle Stickausschlag an, damit enge Kurven möglich bleiben. Die Verstärkung sitzt also in der Kennlinie am Rand, nicht in einem harten Deadzone-Sprung.</p>
+          <pre>betrag = min(1, abs(lenkung))
+geformt = betrag² × (3 - 2 × betrag)
+stick_x = vorzeichen(lenkung) × geformt × 32767</pre>
+          <p>Den Drehweg und die Kurvenreaktion stellst du getrennt ein: <code>--sensitivity</code> bestimmt, wie viel sich die Lenkung pro Jog-Schritt ändert. Eine niedrigere Zahl braucht mehr Drehweg. Die S-Kurve verstärkt den stärkeren Einschlag. Mit <code>--recenter</code> kann optional eine Rückstellung pro Sekunde gesetzt werden; <code>0</code> lässt den Wert stehen.</p>
+          <div class="callout"><strong class="text-acid">Praktischer Startwert:</strong> Deck 2, Empfindlichkeit <code>0.02</code>, Rückstellung <code>0</code>. Für einen größeren nötigen Drehweg reduzierst du <code>--sensitivity</code> schrittweise. Wenn der volle Lenkeinschlag kaum erreichbar ist, erhöhst du sie etwas.</div>
+
+          <h2 id="setup"><span class="mono mr-3 align-middle text-sm text-acid">06</span>Das Projekt selbst bauen und starten</h2>
+          <h3>1. Was du brauchst</h3>
+          <ul><li>Windows 10 oder 11 und einen per USB angeschlossenen DDJ-FLX4.</li><li>Python 3.10 oder neuer im PATH, sodass <code>py</code> in PowerShell verfügbar ist.</li><li>Für analoge Gamepad-Ausgabe das Python-Paket <code>vgamepad</code> und den ViGEmBus-Treiber.</li><li>Ein Spiel, das einen XInput/Xbox-Controller annimmt, und ein passendes In-Game-Controller-Profil.</li></ul>
+          <h3>2. Repository und Gamepad-Treiber</h3>
+          <p>Lege das Projekt lokal ab oder klone das Repository. Für das virtuelle Gamepad startest du <code>install_gamepad.bat</code> und schließt die Treiberinstallation ab. Ohne Treiber kann der Prototyp auf Tastaturausgabe zurückfallen. Der Fallback ist digital: Er kennt nur links/rechts, Gas und Bremse als Tasten, keine fein dosierten Triggerwerte.</p>
+          <h3>3. FLX4 anschließen und Ausgabe wählen</h3>
+          <p>Schließe den Controller direkt per USB an. Schließe rekordbox oder andere MIDI-Programme, falls sie den MIDI-Eingang exklusiv geöffnet halten. Starte dann das gewünschte Script. Forza verwendet die separate stabile Beispielbelegung; The Crew 2 besitzt einen eigenen Starter, der das Spiel über Steam öffnet.</p>
+          <pre># Forza-Beispiel, Deck 2
+py flx4_forza.py --deck 2 --sensitivity 0.02 --output auto
+
+# The Crew 2, mit Spielstart
+start_crew2.bat
+
+# The Crew 2 nur als Controller-Brücke
+py flx4_crew2.py --no-launch --deck 2 --sensitivity 0.02 --output gamepad
+
+# Crew-2-Tastenbelegung ändern
+py flx4_crew2.py --bind-a 11 --bind-b 0 --bind-x 4 --bind-y 5</pre>
+          <h3>4. Controller im Spiel zuweisen</h3>
+          <p>Starte das Script, fokussiere das Spielfenster und kontrolliere zuerst die neutralen Werte. Bewege den Fader langsam durch die Mittelstellung: Gas und Bremse sollten am Nullpunkt beide aus sein. Drehe das Jogwheel in beide Richtungen. Ordne im Steuerungsmenü des Spiels den erkannten Xbox-Stick, die Trigger und Buttons den gewünschten Aktionen zu. Die virtuelle Controller-Schaltfläche muss eventuell explizit aktiviert oder als primäres Gerät ausgewählt werden.</p>
+          <h3>5. Änderungen am Quelltext</h3>
+          <p>Die Windows-MIDI-Öffnung, MIDI-Callback-Strukturen und Keyboard-Ausgabe liegen im Python-Beispiel. Die Gamepad-Zustandsupdates verwenden vgamepad. Die Crew-2-Datei erweitert den Controller um vier Note-zu-Button-Belegungen. Zum eigenen Ausbau kannst du die Note-/CC-Filter, die Kennlinie, Fader-Totzone, Buttons oder das Deck anpassen. Halte den Callback kurz und gib bei jeder Programmbeendigung alle Buttons, Trigger und Achsen frei.</p>
+
+          <h2 id="fehler"><span class="mono mr-3 align-middle text-sm text-acid">07</span>Fehlersuche und Grenzen</h2>
+          <h3>Das FLX4 wird nicht gefunden</h3><p>Prüfe das USB-Kabel, schließe Software, die den Controller belegt, und kontrolliere den angezeigten MIDI-Gerätenamen. Das Script sucht nach „FLX4“ im Namen. Wenn Windows das Gerät anders benennt, muss die Suchbedingung in der MIDI-Eingangsauswahl angepasst werden.</p>
+          <h3>Im Spiel bewegt sich nichts</h3><p>Schau auf die Konsolenausgabe: Der MIDI-Status sollte sich beim Fader und beim Jogwheel ändern. Achte außerdem darauf, dass der virtuelle Gamepad-Modus aktiv ist und der Treiber installiert ist. Falls mehrere Controller angeschlossen sind, kann das Spiel das falsche Eingabegerät priorisieren.</p>
+          <h3>Der Button bleibt hängen</h3><p>Ein gedrückter Button wird als Note-on gehalten und muss eine Note-off-Meldung erhalten. Bei einem Programmabbruch werden alle Ausgänge im Cleanup freigegeben. Hat ein Controller eine andere Note-off-Form, muss sie im MIDI-Callback berücksichtigt werden. Den Prozess nicht hart beenden, solange noch Inputs aktiv sind.</p>
+          <h3>Was dieser Aufbau nicht kann</h3><p>Ein Jogwheel bietet keine echte Lenkradstellung, keine Federzentrierung und kein Force Feedback. Der Fader ist ein einzelner Regler, keine zwei getrennten Pedale. Das Setup ist ein kreativer Controller-Prototyp und muss je nach Spiel und persönlicher Belegung kalibriert werden. Einzelne Titel können virtuelle Eingabegeräte oder gleichzeitige Eingaben unterschiedlich behandeln.</p>
+
+          <h2 id="led-feedback"><span class="mono mr-3 align-middle text-sm text-acid">08</span>LED-Feedback zurück an den FLX4</h2>
+          <p>Der FLX4 ist nicht nur ein MIDI-Eingabegerät: Windows stellt zusätzlich einen MIDI-Ausgang bereit. Die Desktop-App und die Forza- und Crew-2-Skripte öffnen diesen Ausgang und senden für belegte Note-Tasten die LED-Zustände zurück an den Controller. So kann eine Pad- oder Tasten-LED dem Game-Button folgen: an, solange der Eingang gedrückt ist; wieder aus, wenn die Eingabe losgelassen wird. Bei einer Umschalt-Belegung bleibt das Licht stattdessen an, bis der nächste Klick den Zustand ausschaltet.</p>
+          <p>Entscheidend ist das vom FLX4 erwartete MIDI-Format: Für LED an wird <code>Note On</code> mit Velocity <code>127</code> gesendet. Für LED aus sendet der Host ebenfalls <code>Note On</code>, diesmal mit Velocity <code>0</code>. Das ist nicht dasselbe wie ein separates MIDI-<code>Note Off</code>. Wer beim Ausschalten den falschen Status sendet, kann genau das beobachtete Verhalten bekommen: Tasten leuchten beim Drücken, bleiben nach dem Loslassen aber an.</p>
+          <pre># Beispiel: Kanal 8, Pad-Note 0
+# LED an:  0x97 0x00 0x7F  (Note On, velocity 127)
+# LED aus: 0x97 0x00 0x00  (Note On, velocity 0)</pre>
+          <p>Die offizielle MIDI-Referenz unterscheidet zwischen Bedienelementen mit einem MIDI-OUT-Eintrag und solchen, die nur MIDI-IN senden. Pads und einige Tasten unterstützen Rückmeldung; Jogwheel und Fader haben keine LED-Rückmeldung über diesen MIDI-Weg. Außerdem hat die FX-ON/OFF-Taste ein eigenes Blink-/Dauerlicht-Verhalten. Eine vollständige Liste samt Einschränkungen steht in der <a class="font-semibold text-acid underline" href="flx4-led-support.html">LED-Support-Tabelle</a>. Die <a class="font-semibold text-acid underline" href="flx4-input-reference.html">MIDI-Input-Tabelle</a> zeigt zusätzlich, welche Tasten, Fader, Räder und Regler der FLX4 an den PC melden.</p>
+          <h2>Das Wichtigste zum Mitnehmen</h2>
+          <p>Der Trick ist keine Spezial-Hardware, sondern eine kleine, saubere Übersetzungsschicht: WinMM nimmt MIDI an, eine Queue entkoppelt den Geräte-Callback, ein Mapping rechnet Werte um und vgamepad meldet einen Xbox-Controller an Windows. Parallel schickt MIDI-Out den passenden Button-Zustand zurück an die LEDs des FLX4. Wer die Nachrichtentypen kennt und die Werte sauber skaliert, kann viele MIDI-Controller auf Game-Eingaben abbilden.</p>
+          <div class="mt-12 border-t border-black/10 pt-7"><span class="mono text-[9px] uppercase tracking-[.17em] text-black/30">END OF NOTE 001</span><p class="mt-3 !text-sm !text-black/45">Weiterbauen, messen, ausprobieren. Der FLX4 ist erst der Anfang.</p></div>
+        </article>
         <div id="fade-edge" class="pointer-events-none absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-ink via-ink/90 to-transparent"></div>
-        <div id="gate-card" class="absolute inset-0 z-10 grid place-items-center px-4">
-          <div class="mx-auto max-w-md rounded-3xl border border-black/10 bg-white/95 p-7 text-center shadow-2xl shadow-black/15 backdrop-blur-xl sm:p-9">
+        <div id="gate-card" class="absolute inset-x-0 top-12 z-10 hidden min-h-[530px] place-items-center px-4">
+          <div class="mx-auto max-w-md rounded-3xl border border-black/10 bg-white p-7 text-center shadow-2xl shadow-black/60 backdrop-blur-xl sm:p-9">
             <div class="mx-auto mb-5 grid h-12 w-12 place-items-center rounded-2xl border border-acid/25 bg-acid/10 text-acid"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3m-12 0h14v11H5V10Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
             <p class="mono text-[10px] uppercase tracking-[.2em] text-acid">EARLY ACCESS</p>
             <h2 class="mt-3 !my-0 text-3xl font-semibold tracking-[-.04em] text-[#17181b]">Der Build-Guide ist noch gesperrt.</h2>
             <p class="mt-4 text-sm leading-6 text-black/55">Trag dich ein und wir markieren dich auf Instagram oder TikTok, sobald die Seite freigeschaltet ist.</p>
             <button type="button" data-open-form class="mt-7 inline-flex w-full items-center justify-center gap-3 rounded-full bg-acid px-5 py-3.5 text-sm font-semibold text-white transition hover:bg-[#293b78]">Registrieren zum freischalten <span aria-hidden="true">↗</span></button>
-            <p class="mt-4 text-[11px] leading-5 text-black/45">Wir markieren dich auf Instagram/tiktok sobald die Seite freigeschaltet ist</p>
-            <div class="mono mt-6 border-t border-black/10 pt-5 text-[9px] uppercase tracking-[.15em] text-black/35">NAME · E-MAIL · SOCIAL HANDLE</div>
+            <p class="mt-4 text-[11px] leading-5 text-black/35">Wir markieren dich auf Instagram/tiktok sobald die Seite freigeschaltet ist</p>
+            <div class="mono mt-6 border-t border-black/10 pt-5 text-[9px] uppercase tracking-[.15em] text-black/30">NAME · E-MAIL · SOCIAL HANDLE</div>
           </div>
         </div>
       </div>
     </section>
+
+    <section class="border-y border-black/[.07] bg-black/[.018]">
+      <div class="mx-auto flex max-w-7xl flex-col gap-5 px-5 py-9 sm:px-8 md:flex-row md:items-center md:justify-between">
+        <div><p class="mono text-[9px] uppercase tracking-[.18em] text-acid">BUILD YOUR OWN INPUT</p><h2 class="mt-2 text-2xl font-semibold tracking-[-.04em]">Vom Tutorial zum eigenen Mapping.</h2></div>
+        <button type="button" data-open-form class="inline-flex w-fit items-center gap-3 rounded-full border border-black/15 px-5 py-3 text-sm text-black/80 transition hover:border-acid hover:text-acid">Zur Early-Access-Liste <span>↗</span></button>
+      </div>
+    </section>
   </main>
+
   <footer class="mx-auto flex max-w-7xl flex-col gap-3 px-5 py-8 text-xs text-black/35 sm:px-8 md:flex-row md:items-center md:justify-between"><span class="mono tracking-[.14em]">LOKRO LAB © 2026</span><span>Ein unabhängiger Maker-Guide rund um MIDI und Game-Controller.</span><a class="transition hover:text-acid" href="#top">Zurück nach oben ↑</a></footer>
 
   <div id="form-modal" class="modal-backdrop fixed inset-0 z-50 grid place-items-center bg-black/75 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="form-title">
@@ -184,6 +304,10 @@
   </script>
 </body>
 </html>
+
+
+
+
 
 
 
