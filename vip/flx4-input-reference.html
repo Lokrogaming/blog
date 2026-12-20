@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f5f2" />
+  <meta name="description" content="Vollständige Übersicht der MIDI-Eingaben am Pioneer DDJ-FLX4: Buttons, Pads, Fader, Regler und Jogwheels." />
+  <title>FLX4 MIDI Input Map — LOKRO LAB</title>
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('flx4-blog-theme') || 'light'; } catch { document.documentElement.dataset.theme = 'light'; }</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { theme: { extend: { colors: { acid: '#34488c' }, fontFamily: { sans: ['Google Sans', 'ui-sans-serif', 'system-ui'], display: ['Cal Sans', 'Google Sans', 'ui-sans-serif', 'system-ui'] } } } };</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=DM+Mono:wght@400;500&family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { color-scheme:light; --acid:#34488c; --paper:#16171b; --muted:#777a82; --line:rgba(16,17,20,.12); --canvas:#f6f5f2; }
+    html[data-theme="dark"] { color-scheme:dark; --paper:#f0f1f3; --muted:#a4a8b0; --line:rgba(255,255,255,.13); --canvas:#111315; }
+    * { box-sizing:border-box; } body { margin:0; background:var(--canvas); color:var(--paper); font-family:'Google Sans',sans-serif; }
+    html[data-theme="dark"] body, html[data-theme="dark"] header { background:var(--canvas)!important; color:var(--paper); } html[data-theme="dark"] header nav [class~="text-[#17181b]"] { color:var(--paper)!important; }
+    html[data-theme="dark"] [class*="text-black/30"] { color:rgba(235,237,242,.38)!important; } html[data-theme="dark"] [class*="text-black/35"] { color:rgba(235,237,242,.43)!important; }
+    html[data-theme="dark"] [class*="text-black/40"] { color:rgba(235,237,242,.48)!important; } html[data-theme="dark"] [class*="text-black/45"] { color:rgba(235,237,242,.54)!important; }
+    html[data-theme="dark"] [class*="text-black/55"] { color:rgba(235,237,242,.65)!important; } html[data-theme="dark"] [class*="text-black/60"] { color:rgba(235,237,242,.7)!important; }
+    html[data-theme="dark"] [class*="text-black/75"],html[data-theme="dark"] [class*="text-black/80"] { color:rgba(245,246,249,.9)!important; } html[data-theme="dark"] [class*="border-black/"] { border-color:rgba(255,255,255,.14)!important; }
+    html[data-theme="dark"] [class*="bg-black/[."] { background-color:rgba(255,255,255,.045)!important; } html[data-theme="dark"] .article-copy p { color:#b8bdc6; }
+    html[data-theme="dark"] .data-table th { background:#202329; color:#b9c1ce; } html[data-theme="dark"] .data-table td { color:#d5d9e0; border-color:rgba(255,255,255,.12); } html[data-theme="dark"] .data-table tr:nth-child(even) td { background:rgba(255,255,255,.025); }
+    .mono { font-family:'DM Mono',monospace; } .hero-card { position:relative; isolation:isolate; min-height:clamp(34rem,58vw,50rem); overflow:hidden; border-radius:1.25rem; background:#080b18; box-shadow:0 20px 70px rgba(19,24,52,.16); }
+    .hero-card iframe { position:absolute; inset:0; z-index:0; width:100%; height:100%; min-height:100%; border:0; pointer-events:none; } .hero-card::after { content:""; position:absolute; inset:0; z-index:1; background:linear-gradient(90deg,rgba(5,7,18,.48),rgba(8,10,25,.13) 70%),linear-gradient(0deg,rgba(5,7,18,.34),transparent 40%); pointer-events:none; }
+    .article-copy h2 { font-family:'Cal Sans','Google Sans',sans-serif; font-size:clamp(1.8rem,3vw,2.6rem); line-height:1.12; letter-spacing:-.035em; font-weight:400; margin:3rem 0 1.15rem; } .article-copy h3 { font-size:1.25rem; font-weight:600; margin:2rem 0 .7rem; }
+    .article-copy p { color:#62656d; font-size:1rem; line-height:1.8; margin:0 0 1rem; } .article-copy code { color:#34488c; background:rgba(52,72,140,.07); border:1px solid rgba(52,72,140,.14); padding:.13rem .38rem; border-radius:.35rem; font:.9em 'DM Mono',monospace; }
+    .article-copy strong { color:#17181b; font-weight:600; } .data-table { width:100%; border-collapse:collapse; font-size:.88rem; line-height:1.58; } .data-table th { position:sticky; top:0; background:#f0f0ee; color:#595d66; font:500 .68rem 'DM Mono',monospace; letter-spacing:.08em; text-align:left; text-transform:uppercase; }
+    .data-table th,.data-table td { padding:.78rem .9rem; border-bottom:1px solid rgba(16,17,20,.09); vertical-align:top; } .data-table td { color:#454953; } .data-table tr:nth-child(even) td { background:rgba(0,0,0,.018); } .data-table code { white-space:nowrap; }
+    .callout { border:1px solid rgba(52,72,140,.18); background:linear-gradient(135deg,rgba(52,72,140,.055),rgba(52,72,140,.015)); border-radius:1rem; padding:1.2rem 1.35rem; margin:1.6rem 0; color:#555a66; line-height:1.75; }
+    @media(max-width:640px) { .hero-card { min-height:36rem; border-radius:1rem; } .data-table { min-width:850px; } }
+  </style>
+</head>
+<body>
+  <header class="relative bg-[#f6f5f2]">
+    <nav class="mx-auto flex max-w-[1600px] items-center justify-between px-5 py-5 sm:px-8 lg:py-7">
+      <a href="flx4-guide-komplett.html#top" class="flex items-center gap-3" aria-label="LOKRO LAB Startseite"><span class="h-3 w-3 rounded-[3px] bg-[#17181b]"></span><span><span class="block text-sm font-semibold tracking-[-.02em]">LOKRO LAB</span><span class="mono block text-[9px] tracking-[.16em] text-black/45">DIY CONTROLLER NOTES</span></span></a>
+      <div class="hidden items-center gap-7 text-sm text-black/55 md:flex"><a class="transition hover:text-black" href="flx4-guide-komplett.html">Guide</a><a class="transition hover:text-black" href="flx4-led-support.html">LEDs</a><a class="transition hover:text-black" href="flx4-input-reference.html">MIDI Map</a></div>
+      <div class="flex items-center gap-2 sm:gap-3"><button id="theme-toggle" type="button" class="mono inline-flex items-center gap-2 rounded-full border border-black/15 px-3 py-2 text-[11px] tracking-wide text-black/75 transition hover:border-acid hover:text-acid" aria-pressed="false" aria-label="Dark mode aktivieren"><span id="theme-icon" aria-hidden="true">☾</span><span id="theme-label">Dark</span></button><a href="flx4-led-support.html" class="mono rounded-full border border-black/15 px-4 py-2 text-[11px] tracking-wide text-black/75 transition hover:border-acid hover:text-acid">LED SUPPORT <span class="ml-2 text-acid">↗</span></a></div>
+    </nav>
+    <div id="top" class="mx-auto max-w-[1600px] px-5 pb-10 sm:px-8 sm:pb-14"><div class="hero-card grid place-items-center px-6 py-12 text-center sm:px-12 lg:px-20">
+      <iframe src="https://backgrounds.supply/gradient-lab/embed#s=eyJtIjoic21va2UiLCJjIjpbIiMwMjAyMDMiLCIjMGEwYTE0IiwiIzNhM2Y1YSIsIiM3ZDhhYTgiLCIjZGRlM2VlIiwiIzAwMDAwMCIsIiMwMDAwMDAiLCIjMDAwMDAwIl0sIm8iOltbMCwwXSxbMCwwXSxbMCwwXSxbMCwwXSxbMCwwXSxbMCwwXSxbMCwwXSxbMCwwXV0sIm4iOjUsImIiOjEsImsiOjEuMTUsInMiOjAuOSwiZyI6MC4wMjUsInAiOnsidV9kZW5zaXR5IjoxLjYsInVfb2N0YXZlcyI6NSwidV9jb250cmFzdDIiOjEuNSwidV9zcGVlZCI6MC4xLCJ1X3N3aXJsIjowLjZ9fQ" loading="lazy" title="Gradient by Backgrounds Supply"></iframe>
+      <div class="relative z-10 mx-auto max-w-5xl text-white"><div class="mono mb-7 inline-flex items-center gap-2 rounded-full border border-black/30 bg-black/20 px-3 py-1.5 text-[10px] uppercase tracking-[.16em] text-white/85 backdrop-blur-sm"><span class="h-1.5 w-1.5 rounded-full bg-white"></span> FIELD NOTES / 003</div><h1 class="font-display text-5xl leading-[.98] tracking-[-.055em] sm:text-7xl lg:text-[7.2rem]">Quiet hardware.<br/><span class="font-sans font-light tracking-[-.065em]">Radical control.</span></h1><p class="mx-auto mt-7 max-w-2xl text-base leading-7 text-white/85 sm:text-lg sm:leading-8">Die vollständige MIDI-Input-Übersicht: Welche Buttons, Pads, Fader, Regler und Räder der FLX4 an den PC melden.</p><a href="#table" class="mt-8 inline-flex items-center gap-3 rounded-full bg-white px-5 py-3 text-sm font-medium text-[#17181b] transition hover:bg-white/85">MIDI-Tabelle öffnen <span aria-hidden="true">↓</span></a></div>
+      <div class="mono absolute bottom-5 left-6 right-6 z-10 flex justify-between text-[9px] uppercase tracking-[.16em] text-white/70 sm:bottom-7 sm:left-8 sm:right-8"><span>LOKRO LAB — FLX4 INPUT MAP</span><span>MIDI IN · NOTE / CC</span></div>
+    </div></div>
+  </header>
+  <main><section class="mx-auto max-w-7xl px-5 py-12 sm:px-8 lg:py-20"><div class="article-copy mx-auto max-w-6xl">
+    <div class="mb-8 flex items-center gap-3"><span class="mono rounded-md border border-black/10 px-2 py-1 text-[9px] uppercase tracking-[.16em] text-black/45">REFERENCE</span><span class="mono text-[9px] text-black/30">HARDWARE · MIDI INPUT</span></div>
+    <h2 id="table">Welche Eingaben kann der FLX4 senden?</h2>
+    <p>Diese Übersicht fasst die Note- und CC-Eingaben aus der offiziellen DDJ-FLX4-MIDI-Referenz zusammen. „Getrackt“ heißt: Ein MIDI-Monitor oder ein Mapping-Programm kann die Nachricht empfangen und auswerten. Ob sie im Spiel schon belegt ist, hängt vom jeweiligen Profil ab. Unsere Desktop-App kann Note-On/Off, CC und 14-Bit-CC lernen; die Forza- und Crew-2-Skripte verwenden jeweils nur ihre konfigurierte Teilmenge.</p>
+    <div class="callout"><strong>Deck-Kanäle:</strong> Die Tabellenwerte verwenden Pioneers menschliche Kanalnummern. Deck 1/2 liegen normalerweise auf Kanal 1/2. Performance-Pads und Effekt-/Mixerbereiche verwenden zusätzliche MIDI-Kanäle, die in den Tabellen pro Zeile angegeben sind. SHIFT kann je nach Funktion eine andere Note senden.</div>
+    <h2>Decks und Jogwheels</h2>
+    <div class="my-5 overflow-x-auto rounded-2xl border border-black/10"><table class="data-table"><thead><tr><th>Control</th><th>MIDI Input</th><th>Kanal</th><th>Was wird gemeldet?</th></tr></thead><tbody>
+      <tr><td>PLAY/PAUSE</td><td>Note 11; Shift: Note 14</td><td>Deck 1/2 → 1/2</td><td>Press/Release als Note-On/Off beziehungsweise Velocity 127/0.</td></tr>
+      <tr><td>CUE</td><td>Note 12; Shift: Note 72</td><td>Deck 1/2 → 1/2</td><td>Press/Release. Die Shift-Funktion nutzt eine eigene Note.</td></tr>
+      <tr><td>SHIFT</td><td>Note 63</td><td>Deck 1/2 → 1/2</td><td>Gedrückt/losgelassen; wird oft als Modifier für andere Eingaben genutzt.</td></tr>
+      <tr><td>Jogwheel-Seite</td><td>CC 33</td><td>Deck 1/2 → 1/2</td><td>Relative Drehschritte: Werte um 64 kodieren Richtung und Schrittweite.</td></tr>
+      <tr><td>Jogwheel-Platter drehen</td><td>CC 34 (Vinyl an), CC 35 (Vinyl aus), Shift CC 41</td><td>Deck 1/2 → 1/2</td><td>Relative Platterbewegung. Der konkrete CC hängt vom Vinyl-Modus ab.</td></tr>
+      <tr><td>Jogwheel berühren</td><td>Note 54; Shift: Note 103</td><td>Deck 1/2 → 1/2</td><td>Kontaktzustand des kapazitiven Plattentellers; das Game-Profil ignoriert ihn derzeit, um Touch-Hänger zu vermeiden.</td></tr>
+      <tr><td>IN / OUT</td><td>IN 16; Shift 76<br/>OUT 17; Shift 78</td><td>Deck 1/2 → 1/2</td><td>Jede Taste sendet eine eigene Note.</td></tr>
+      <tr><td>4 BEAT / EXIT</td><td>Note 77; Shift: Note 80</td><td>Deck 1/2 → 1/2</td><td>Taster-Eingabe, unabhängig vom Jogwheel.</td></tr>
+      <tr><td>CUE/LOOP CALL ◁ / ▷</td><td>◁: 81, Shift 62<br/>▷: 83, Shift 61</td><td>Deck 1/2 → 1/2</td><td>Jede Richtung und Shift-Funktion hat eine eigene Note.</td></tr>
+      <tr><td>BEAT SYNC</td><td>Note 88; long press 92; Shift: 96</td><td>Deck 1/2 → 1/2</td><td>Die Referenz kennzeichnet Long-Press separat.</td></tr>
+      <tr><td>TEMPO-FADER</td><td>CC 0 (MSB) + CC 32 (LSB)</td><td>Deck 1/2 → 1/2</td><td>14-Bit-Position aus zwei CC-Werten; gesamter Weg ist fein aufgelöst.</td></tr>
+    </tbody></table></div>
+    <h2>Effekte, Mixer und Kopfhörer</h2>
+    <div class="my-5 overflow-x-auto rounded-2xl border border-black/10"><table class="data-table"><thead><tr><th>Control</th><th>MIDI Input</th><th>Kanal</th><th>Was wird gemeldet?</th></tr></thead><tbody>
+      <tr><td>FX CH SELECT</td><td>Note 16 / 17, je nach Zielkanal</td><td>5/6</td><td>Taster-/Selektionsausgabe mit festem Datenwert.</td></tr>
+      <tr><td>FX SELECT</td><td>Note 99; Shift: 100</td><td>5/6</td><td>Effektauswahl per Note.</td></tr>
+      <tr><td>BEAT ◁ / ▷</td><td>◁: 74; Shift 102<br/>▷: 75; Shift 107</td><td>5/6</td><td>Links/rechts mit eigener Note pro Richtung.</td></tr>
+      <tr><td>LEVEL/DEPTH</td><td>CC 2 + CC 34 (14-Bit)</td><td>5/6</td><td>Effektstärke als fein aufgelöster Reglerwert.</td></tr>
+      <tr><td>FX ON/OFF</td><td>Note 71; Shift: Note 67</td><td>5/6</td><td>Press/Release als Note; die LED besitzt laut Pioneer ein separates Feedback-Verhalten.</td></tr>
+      <tr><td>Master Level</td><td>CC 8 + CC 40 (14-Bit)</td><td>7</td><td>Master-Lautstärke als Reglerwert.</td></tr>
+      <tr><td>Master Cue</td><td>Note 99; Shift: 120</td><td>7</td><td>Ein/Aus-Taster.</td></tr>
+      <tr><td>TRIM</td><td>CC 4 + CC 36 (14-Bit)</td><td>Deck 1/2 → 1/2</td><td>Gain-/Trim-Regler.</td></tr>
+      <tr><td>EQ HI / MID / LOW</td><td>Deck 1: CC 7, 11, 15<br/>Deck 2: CC 39, 43, 47</td><td>1/2</td><td>Drei getrennte Drehregler je Deck.</td></tr>
+      <tr><td>CFX</td><td>CC 23 / 24</td><td>7</td><td>Crossfader-Effect-Regler je Deckseite.</td></tr>
+      <tr><td>CH CUE</td><td>Note 84; Shift: 104</td><td>Deck 1/2 → 1/2</td><td>Kanal-Monitor-Taster.</td></tr>
+      <tr><td>CH FADER</td><td>CC 19 + CC 51 (14-Bit)</td><td>Deck 1/2 → 1/2</td><td>Je Deck eine lineare Lautstärke-Position.</td></tr>
+      <tr><td>CROSSFADER</td><td>CC 31 + CC 63 (14-Bit); Kanten-Events Note 102/82</td><td>7</td><td>Position, plus gesonderte Shift-Events an den Endanschlägen.</td></tr>
+      <tr><td>MIC LEVEL</td><td>CC 5 + CC 37 (14-Bit)</td><td>7</td><td>Mikrofonlautstärke.</td></tr>
+      <tr><td>SMART CFX</td><td>Note 0; Shift: Note 8</td><td>7</td><td>Press/Release als Note.</td></tr>
+      <tr><td>HEADPHONE MIX / LEVEL</td><td>MIX CC 12 + 44; LEVEL CC 13 + 45 (je 14-Bit)</td><td>7</td><td>Zwei getrennte Reglerwerte.</td></tr>
+      <tr><td>SMART FADER</td><td>Note 1; Shift: Note 9</td><td>7</td><td>Schalter-Eingabe mit Shift-Variante.</td></tr>
+      <tr><td>Android MONO/STEREO</td><td>Note 109; 0 = Stereo, 127 = Mono</td><td>7</td><td>Schiebeschalter als Note-Wert.</td></tr>
+      <tr><td>Channel Level Meter</td><td>Nur MIDI-OUT: CC 2</td><td>Deck 1/2 → 1/2</td><td>LED-Pegelanzeige des Controllers; kein MIDI-Eingaberegler.</td></tr>
+    </tbody></table></div>
+    <h2>Browse, Load und Performance Pads</h2>
+    <div class="my-5 overflow-x-auto rounded-2xl border border-black/10"><table class="data-table"><thead><tr><th>Control</th><th>MIDI Input</th><th>Kanal</th><th>Was wird gemeldet?</th></tr></thead><tbody>
+      <tr><td>BROWSE-Drehregler</td><td>CC 64; Shift: CC 100</td><td>7</td><td>Relative Schritte; Rechts- und Linksdrehung unterscheiden sich über den Wert.</td></tr>
+      <tr><td>BROWSE drücken</td><td>Note 65; Shift: Note 66</td><td>7</td><td>Taster und Shift-Variante.</td></tr>
+      <tr><td>LOAD Deck 1 / Deck 2</td><td>Deck 1: Note 70 (Shift 104)<br/>Deck 2: Note 71 (Shift 122)</td><td>7</td><td>Eigene Note je Ladeziel.</td></tr>
+      <tr><td>Modus-Buttons der Performance-Pads</td><td>Hot Cue 27/105; Pad FX 1 30/107; Beat Jump 32/109; Sampler 34/111</td><td>Deckkanäle</td><td>Pro Modus und Shift-Zustand eine Note.</td></tr>
+      <tr><td>Performance Pads 1–8</td><td>Hot Cue 0–7; Pad FX 1 16–23; Beat Jump 32–39; Sampler 48–55; Keyboard 64–71; Pad FX 2 80–87; Beat Loop 96–103; Key Shift 112–119</td><td>Deck 1/2: Pad-Kanäle 8/10; Shift 9/11</td><td>Acht Pads pro Reihe. Die Note hängt vom aktiven Pad-Modus ab; pro Pad werden Press/Release-Werte gesendet.</td></tr>
+    </tbody></table></div>
+    <h2>Was unsere Game-Profile davon verwenden</h2>
+    <div class="my-5 overflow-x-auto rounded-2xl border border-black/10"><table class="data-table"><thead><tr><th>Profil</th><th>Quellen, die aktuell ausgewertet werden</th><th>Game-Aktion</th></tr></thead><tbody>
+      <tr><td>Desktop / Standard Forza-Mapping</td><td>Deck 2 Tempo CC 0/32; Deck 2 Jogwheel-Seite CC 33; Play/Pause Note 11; Note 0 und Note 4</td><td>Gas/Rückwärts, Lenkung, Handbremse, Gang hoch/runter.</td></tr>
+      <tr><td>The Crew 2</td><td>Deck 2 Tempo CC 0/32; Jogwheel CC 33; konfigurierbare Noten A/B/X/Y (Standard 11/0/4/frei)</td><td>Gas/Rückwärts, Lenkung und vier gehaltene oder umschaltbare Buttons.</td></tr>
+      <tr><td>Eigene Desktop-Belegung</td><td>Gelernte Notes, CC und 14-Bit-CC; Kanal und Quelle lassen sich in der Zuordnung festlegen</td><td>Gamepad-Buttons/-Achsen oder Tastaturausgaben.</td></tr>
+    </tbody></table></div>
+    <p class="mono text-xs text-black/45">Quelle: <a class="font-semibold text-acid underline" href="https://www.pioneerdj.com/-/media/pioneerdj/software-info/controller/ddj-flx4/ddj-flx4_midi_message_list_e1.pdf" target="_blank" rel="noopener noreferrer">Pioneer DJ DDJ-FLX4 MIDI Message List, Version 1.0</a>. „Kann getrackt werden“ beschreibt das MIDI-Signal am Gerät, nicht eine bereits aktive Belegung im Spiel.</p>
+    <div class="mt-12 grid gap-4 border-t border-black/10 pt-7 sm:grid-cols-2"><a class="rounded-2xl border border-black/10 p-5 transition hover:border-acid" href="flx4-guide-komplett.html"><span class="mono text-[9px] uppercase tracking-[.16em] text-acid">FIELD NOTES / 001</span><strong class="mt-2 block">Zurück zum vollständigen Bau-Guide →</strong></a><a class="rounded-2xl border border-black/10 p-5 transition hover:border-acid" href="flx4-led-support.html"><span class="mono text-[9px] uppercase tracking-[.16em] text-acid">REFERENCE / 002</span><strong class="mt-2 block">LED-fähige Buttons und Pads ansehen →</strong></a></div>
+  </div></section></main>
+  <footer class="mx-auto flex max-w-7xl flex-col gap-3 px-5 py-8 text-xs text-black/35 sm:px-8 md:flex-row md:items-center md:justify-between"><span class="mono tracking-[.14em]">LOKRO LAB © 2026</span><span>Ein unabhängiger Maker-Guide rund um MIDI und Game-Controller.</span><a class="transition hover:text-acid" href="#top">Zurück nach oben ↑</a></footer>
+  <script>
+    const root=document.documentElement, toggle=document.getElementById('theme-toggle');
+    function syncTheme(){const dark=root.dataset.theme==='dark';toggle.setAttribute('aria-pressed',String(dark));document.getElementById('theme-icon').textContent=dark?'☀':'☾';document.getElementById('theme-label').textContent=dark?'White':'Dark';document.querySelector('meta[name="theme-color"]').content=dark?'#111315':'#f6f5f2';}
+    toggle.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('flx4-blog-theme',root.dataset.theme)}catch{}syncTheme()});syncTheme();
+  </script>
+</body>
+</html>
